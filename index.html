@@ -1,0 +1,1713 @@
+<!DOCTYPE html>
+
+<html lang="si"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ධම්ම පාසල් ද්වාරය - නිවස</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Lexend:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary": "#ffffff",
+                    "primary": "#8f4e00",
+                    "outline-variant": "#dbc2b0",
+                    "surface-container-high": "#e9e8e4",
+                    "primary-container": "#ff9933",
+                    "on-secondary-fixed-variant": "#574500",
+                    "secondary-fixed-dim": "#e9c349",
+                    "on-tertiary-fixed": "#2c160e",
+                    "background": "#faf9f5",
+                    "surface-container-low": "#f4f4f0",
+                    "on-primary-container": "#693800",
+                    "primary-fixed-dim": "#ffb77a",
+                    "on-error-container": "#93000a",
+                    "on-error": "#ffffff",
+                    "inverse-primary": "#ffb77a",
+                    "tertiary-fixed": "#ffdbd0",
+                    "primary-fixed": "#ffdcc2",
+                    "secondary-fixed": "#ffe088",
+                    "tertiary-container": "#d0a99d",
+                    "surface-dim": "#dbdad6",
+                    "surface-container": "#efeeea",
+                    "surface-container-highest": "#e3e2df",
+                    "on-tertiary-fixed-variant": "#5d4037",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-tint": "#8f4e00",
+                    "secondary-container": "#fed65b",
+                    "inverse-surface": "#2f312e",
+                    "inverse-on-surface": "#f2f1ed",
+                    "on-secondary-container": "#745c00",
+                    "secondary": "#735c00",
+                    "outline": "#887364",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed": "#2e1500",
+                    "on-tertiary-container": "#5a3d34",
+                    "error-container": "#ffdad6",
+                    "surface-variant": "#e3e2df",
+                    "on-primary-fixed-variant": "#6d3a00",
+                    "on-secondary-fixed": "#241a00",
+                    "on-background": "#1b1c1a",
+                    "on-tertiary": "#ffffff",
+                    "surface": "#faf9f5",
+                    "surface-bright": "#faf9f5",
+                    "on-surface": "#1b1c1a",
+                    "tertiary-fixed-dim": "#e7bdb1",
+                    "on-secondary": "#ffffff",
+                    "tertiary": "#77574d",
+                    "on-surface-variant": "#554336"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "md": "16px",
+                    "lg": "24px",
+                    "gutter": "24px",
+                    "sm": "8px",
+                    "container-max": "1280px",
+                    "xs": "4px",
+                    "unit": "4px",
+                    "xl": "48px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Noto Serif"],
+                    "label-sm": ["Lexend"],
+                    "label-md": ["Lexend"],
+                    "display-lg": ["Noto Serif"],
+                    "headline-lg": ["Noto Serif"],
+                    "body-md": ["Lexend"],
+                    "body-lg": ["Lexend"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .bento-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            grid-auto-rows: 180px;
+            gap: 24px;
+        }
+        .pattern-bg {
+            background-color: #faf9f5;
+            background-image: radial-gradient(#8f4e00 0.5px, transparent 0.5px);
+            background-size: 24px 24px;
+            opacity: 0.05;
+        }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-surface">
+<nav class="fixed top-0 w-full z-50 border-b border-stone-200/50 bg-orange-50/90 backdrop-blur-md shadow-sm font-serif antialiased">
+<div class="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-bold text-orange-700 tracking-tight">ධම්ම පාසල් ද්වාරය</div>
+<div class="hidden md:flex gap-8 items-center">
+<a class="text-orange-700 border-b-2 border-orange-600 pb-1 font-bold transition-colors duration-300" href="#">මුල් පිටුව</a>
+<a class="text-stone-600 font-medium hover:text-orange-500 transition-colors duration-300" href="#">වීඩියෝ සංරක්ෂිතය</a>
+<a class="text-stone-600 font-medium hover:text-orange-500 transition-colors duration-300" href="#">ශිෂ්‍ය බ්ලොග් අඩවිය</a>
+<a class="text-stone-600 font-medium hover:text-orange-500 transition-colors duration-300" href="#">පාලක පුවරුව</a>
+<a class="text-stone-600 font-medium hover:text-orange-500 transition-colors duration-300" href="#">සම්බන්ධ වන්න</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-stone-600 hover:text-orange-600 transition-colors">notifications</button>
+<button class="material-symbols-outlined text-stone-600 hover:text-orange-600 transition-colors">account_circle</button>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-md active:scale-95 duration-150 transition-all shadow-lg shadow-primary/20">පිවිසෙන්න</button>
+</div>
+</div>
+</nav>
+<main class="pt-24">
+<section class="relative min-h-[819px] flex items-center overflow-hidden">
+<div class="absolute inset-0 z-0">
+<img class="w-full h-full object-cover brightness-[0.85]" data-alt="Serene Buddhist temple architecture at sunrise with golden sunlight reflecting on white walls and lush tropical greenery in Sri Lanka" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAVvtv7p3PBQbsxS8u0BxhEbVGkKH4K0flIttQVoBurVdN6mrFDJdtk7wzu-93HNyHzlnjJSc1DrETOIAOooMcQlqaVnSfCTa4A-dbwhMNThE_QG5RZgfWzTkKoXsFDYSLFgRYUidKktD6QR8za6ouS0qo665a7MT2kE-9jiIa7YCyR4tvz1epy0vbigF_ozCyS53O1uM5MB6vUv9d9vf_QQ-L5lme0ZgjjjfktOKLiLQHgVQVANct-N3ulZa0vc0I4n_pO6aGIoCw"/>
+<div class="absolute inset-0 bg-gradient-to-r from-orange-900/60 to-transparent"></div>
+</div>
+<div class="container-max mx-auto px-gutter relative z-10">
+<div class="max-w-2xl">
+<span class="inline-block bg-secondary-container text-on-secondary-container px-4 py-1 rounded-full font-label-md mb-6">අලුත් පරපුරට දහම් දැනුම</span>
+<h1 class="font-display-lg text-display-lg text-white mb-6 leading-tight">ධර්මයේ ආලෝකයෙන් <br/><span class="text-secondary-fixed">හෙට දවස ආලෝකවත් කරමු</span></h1>
+<p class="font-body-lg text-body-lg text-white/90 mb-10 max-w-lg">බුදු දහමේ උතුම් පණිවිඩය නවීන තාක්ෂණය ඔස්සේ ශ්‍රී ලාංකීය දූ දරුවන් වෙත සමීප කරවන නිල මාධ්‍ය ඒකකය.</p>
+<div class="flex flex-wrap gap-4">
+<button class="bg-primary-container text-on-primary-container px-8 py-4 rounded-xl font-label-md flex items-center gap-2 hover:bg-primary transition-all active:scale-95 shadow-xl">
+                            දැන්ම ඉගෙනුම අරඹන්න
+                            <span class="material-symbols-outlined">arrow_forward</span>
+</button>
+<button class="bg-white/10 backdrop-blur-md border border-white/30 text-white px-8 py-4 rounded-xl font-label-md hover:bg-white/20 transition-all active:scale-95">
+                            වැඩි විස්තර
+                        </button>
+</div>
+</div>
+</div>
+</section>
+<section class="py-xl relative">
+<div class="pattern-bg absolute inset-0 z-0"></div>
+<div class="container-max mx-auto px-gutter relative z-10">
+<div class="flex justify-between items-end mb-12">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-primary mb-2">පුවත් සහ කාලීන සිදුවීම්</h2>
+<p class="font-body-md text-on-surface-variant">දහම් පාසල් අධ්‍යාපන ඒකකයේ නවතම තොරතුරු</p>
+</div>
+<button class="text-primary font-label-md flex items-center gap-1 hover:underline underline-offset-4">
+                        සියලු පුවත් බලන්න
+                        <span class="material-symbols-outlined text-sm">open_in_new</span>
+</button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm border border-outline-variant/30 hover:shadow-md transition-shadow">
+<div class="h-48 rounded-lg overflow-hidden mb-4">
+<img class="w-full h-full object-cover" data-alt="Pile of traditional Buddhist scriptures and books with a small clay lamp on a rustic wooden table with soft focus background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD3sVTIZwMyKK8iX5B8TGC6lfNyhlbsLmPiDoiu-CStu4ohQxgTyHKNyW-CNRGuZlbutPYe1aw6JHLtsAr5lZWWTTv5baAka3m1cSgQxA0it7f2FB2E-In9js7nZUDvQ0ZgFMWcUjaqsigex2y7oIia0_hzKJKc2v2s2EeIqVMG3QPa_uSoy7phF0tTZr-dzigQXuvd5uMNA93Ul9GPc1nFRVCOG59yJvAhazLsxiB7KQaRUL_DOgjJ1KCJf7P6lJ8ICDwTUPKVEgM"/>
+</div>
+<span class="text-xs font-label-sm text-primary uppercase tracking-wider">අධ්‍යාපනික</span>
+<h3 class="font-headline-md text-headline-md my-2">නව දහම් පාසල් පෙළ පොත් කට්ටලය නිකුත් වෙයි</h3>
+<p class="font-body-md text-on-surface-variant line-clamp-2">මෙම වසර සඳහා වන නව පෙළ පොත් කට්ටලය දැන් සෑම දහම් පාසල් මධ්‍යස්ථානයකින්ම ලබාගත හැකිය.</p>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm border border-outline-variant/30 hover:shadow-md transition-shadow">
+<div class="h-48 rounded-lg overflow-hidden mb-4">
+<img class="w-full h-full object-cover" data-alt="Group of smiling young students in traditional white clothing sitting in a circle outdoors for a learning activity" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCl-4f6U3Cx5gfvxuPYConyhXgthg8NtHltQ8AjAf04tVxnb0Ol8x-dYpoeyne49M04F4iUeTEdI-Mboaw4kQ3wfVbuBQd7zVcz4m6_kXKryZ1OL-zqlNh79UqpEFlKSsTQGIKi7zrAIgHU90gRKvN-io6pJ57el6HreJujvBcOJZOFCSolLWiWXL-efpGoeEcAt90PIDZ6-p_cgIkPPGamqq_q5ZBh8ql_KLPnQYXklL5i2_oMVmRtZtuBWeJNMTyqSW0p55IOD0M"/>
+</div>
+<span class="text-xs font-label-sm text-secondary uppercase tracking-wider">සිදුවීම්</span>
+<h3 class="font-headline-md text-headline-md my-2">සමස්ත ලංකා දහම් දැනුම තරඟාවලිය - 2024</h3>
+<p class="font-body-md text-on-surface-variant line-clamp-2">දිස්ත්‍රික් මට්ටමේ තරඟ ජයග්‍රාහකයින් සඳහා වන අවසන් මහා තරඟය ලබන මස කොළඹදී පැවැත්වේ.</p>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-xl shadow-sm border border-outline-variant/30 hover:shadow-md transition-shadow">
+<div class="h-48 rounded-lg overflow-hidden mb-4">
+<img class="w-full h-full object-cover" data-alt="Peaceful group meditation session in a sunlit hall with participants sitting on mats in a serene atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB9cly-oXH7mNGI6QpsnmKaOo7WZCwOJu2VcAIDtkYIT-aMm7_l4tfCseAlNkb-hZTv1EXHZP5wiFD4PaFsjRBCgDB1PfM5hjthWlEA8QyRQ-fkeAEvJJCEuuKX701_oRHCWtXWBlJi73fH8GRJaip8eVAS378macqiKD3Q9Wx1M635VIEEvNTyyCm9Q5awbXQEReNVBvssxeZg1OkM_6qOw5_W0ug99aVOJaDB6QvhRmKVvLs4x061rH50XNhBUsYCm-nCW3YPOpE"/>
+</div>
+<span class="text-xs font-label-sm text-tertiary uppercase tracking-wider">වැඩසටහන්</span>
+<h3 class="font-headline-md text-headline-md my-2">පෝය දින සීල සමාදාන වැඩසටහන් මාලාව</h3>
+<p class="font-body-md text-on-surface-variant line-clamp-2">එළඹෙන පසළොස්වක පෝය දින දිවයින පුරා පවත්වනු ලබන විශේෂ ආගමික වැඩසටහන් මෙහි ඇතුලත් වේ.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-xl bg-surface-container">
+<div class="container-max mx-auto px-gutter">
+<div class="flex flex-col md:flex-row gap-12 items-center mb-16">
+<div class="flex-1">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-6">අපගේ වීඩියෝ සංරක්ෂිතය</h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant mb-8">ගෞරවනීය මහා සංඝරත්නය විසින් පවත්වනු ලබන ධර්ම දේශනා සහ දහම් පාසල් විෂය මාලාවට අදාළ වීඩියෝ පාඩම් මෙතැනින් නරඹන්න.</p>
+<div class="space-y-4">
+<div class="flex gap-4 p-4 bg-white rounded-xl shadow-sm">
+<span class="material-symbols-outlined text-primary-container text-4xl">live_tv</span>
+<div>
+<h4 class="font-headline-md text-headline-md text-sm">සජීවී ධර්ම සාකච්ඡා</h4>
+<p class="text-xs text-on-surface-variant">සෑම සෙනසුරාදා දිනකම පස්වරු 6.00 ට</p>
+</div>
+</div>
+<div class="flex gap-4 p-4 bg-white rounded-xl shadow-sm">
+<span class="material-symbols-outlined text-primary-container text-4xl">school</span>
+<div>
+<h4 class="font-headline-md text-headline-md text-sm">විෂයානුබද්ධ පාඩම් මාලා</h4>
+<p class="text-xs text-on-surface-variant">1 ශ්‍රේණියේ සිට 13 ශ්‍රේණිය දක්වා</p>
+</div>
+</div>
+</div>
+</div>
+<div class="flex-1 w-full">
+<div class="relative rounded-3xl overflow-hidden shadow-2xl aspect-video group">
+<img class="w-full h-full object-cover" data-alt="Stunning aerial cinematic shot of a golden Buddha statue overlooking mountains in the clouds at dusk" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBQYVIiX91hTylIGpZNQK0czygOvRo-EkF7YcC2pJIWIm8-Ym-vGivNF8dgSdgakEduc9FE5LVsADA3mQPyx4bTFoqbbH64k0Gacmd7pb65qh19SjWLAEKF2UF3VdlJiLf3x5VlyijR_RcRh0MRNGYN6rt5xTXJkZN1A5b4ceRAjeJvUp6LxOHd5z5_FpRE1z0M9znC5nOS4eF_JekdbSXfIUcm9JWJDvPgNw3jtb9A9_LDr_I3VCnuXa06WvHQ9lBSPkAnUR05Qcs"/>
+<div class="absolute inset-0 bg-black/30 flex items-center justify-center group-hover:bg-black/20 transition-colors">
+<button class="w-20 h-20 bg-primary-container rounded-full flex items-center justify-center shadow-glow active:scale-90 transition-transform">
+<span class="material-symbols-outlined text-on-primary-container text-4xl" style="font-variation-settings: 'FILL' 1;">play_arrow</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+<div class="relative group cursor-pointer overflow-hidden rounded-2xl aspect-square">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Detail of intricate traditional wood carvings in a Buddhist temple interior with warm natural lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPvYNtmTAoMNPU7bThg5FgBr5LsOadpXRzyb7eyZuIFBeYrESyVYM-t-u3OD-eMzq5pkiJYPm6VHsj34IyfF7a1DGCG7JX8epbuCKLuqT4wc9JGRd6aheneFysEsqKG1yLseHK27N7AzhDPR-N9tqomQ56Tad0_fSIDwdFuuFulqjjzZAlP-eXnuRPavxoQCbuRxd19RLOB2m909AFgQS5PZPF2jwRrM4IBRkxzZ5d9v3x30KTJyn0cFlivHYUgedZeFln0-JIc-M"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent p-4 flex flex-col justify-end">
+<p class="text-white font-label-md">බෞද්ධ සංස්කෘතිය</p>
+<p class="text-white/70 text-xs">වීඩියෝ 12</p>
+</div>
+</div>
+<div class="relative group cursor-pointer overflow-hidden rounded-2xl aspect-square">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Ancient stone inscriptions and hieroglyphs in a historical Sri Lankan archeological site under bright sunlight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkFkyzI6euNoTSNng5VlqnPL6Fqv9gWuYzuvHdUzX5DAVjKyaC2DTWGI3Odo-R1RCMueEbMOijjRkREGRv-b-fsLTs41hqO9VDWuBAvEUbq6Mm6wV7GepennZpdvgXnjBafFOZF0pxK0RN3JJBVwKx2EW_ueFZEAVjLi61nwFM3ohwy2moNXbjzBGA5Xi0U63GirQ5pDJn5vjtN1mK0rl9X1dvxBVZ7KYK28KV85NYXcgwKdknsmiVvw8rjCfnlzYAEarkPonuaCw"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent p-4 flex flex-col justify-end">
+<p class="text-white font-label-md">ඉතිහාසය</p>
+<p class="text-white/70 text-xs">වීඩියෝ 08</p>
+</div>
+</div>
+<div class="relative group cursor-pointer overflow-hidden rounded-2xl aspect-square">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="Traditional oil lamps flickering in front of a white pagoda at night with long exposure light trails" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBXlxP4wUBu-DJPArYFIf-PWl-G6bmcWQTxG_y2FfME8XYD429Ja-_18hle23vHVb7bno5vOp6OAniBGPzR5nYsX-7zxbLI3JkeqEnTzS7GjbhJDcOeVQMFNVBdzop8eG9DhjP6OucqtC0jnGdCGHDkIRGwJZKXNvvTUEl8ecpGgZaylyQ2tWoiQMmw_BC6DiweO3c1qddECRDTAz-2C11WJgndG4rLgtqamVqdg8Xn28hqmpJybPDpbS3x7G54XHXOvRgeMQE9lCg"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent p-4 flex flex-col justify-end">
+<p class="text-white font-label-md">වන්දනා ගාථා</p>
+<p class="text-white/70 text-xs">වීඩියෝ 15</p>
+</div>
+</div>
+<div class="relative group cursor-pointer overflow-hidden rounded-2xl aspect-square">
+<img class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-500" data-alt="A single lotus flower blooming in a calm pond with ripples on the water surface and soft morning light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAmv5FD_hyB9HtTpa8sQTUBQZ3WBctvK85bco3Q3mVfzKQukceSolO1LauWdVQMMGXeitngf5bcnrp3CutZi_IzKc3ZAzPL7_U_KX_oUn0EHMDAJvkqGqXQaqgE514DS6-KeDhZ4QON4yyyXXRe1p6aIVl-zkcBKSa0spxnKaKusovmdruDljr_9nxX22LKLI48hb7wsTOknyGrLi6tZS2n3zLNqreNmypXYDyGbt35UT5rRgyFL3KmFjukXOZwKjHRLXfCE-g1eJ8"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent p-4 flex flex-col justify-end">
+<p class="text-white font-label-md">භාවනා පාඩම්</p>
+<p class="text-white/70 text-xs">වීඩියෝ 20</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+<section class="py-xl">
+<div class="container-max mx-auto px-gutter">
+<div class="bg-surface-container-low border border-outline-variant/20 rounded-3xl p-8 md:p-12 relative overflow-hidden">
+<div class="absolute top-0 right-0 p-8 opacity-10 pointer-events-none">
+<span class="material-symbols-outlined text-[120px]">format_quote</span>
+</div>
+<div class="max-w-3xl relative z-10">
+<div class="w-12 h-1 bg-primary mb-6"></div>
+<h2 class="font-headline-lg text-headline-lg italic text-on-tertiary-fixed-variant mb-6 leading-relaxed">
+                            "නහී වෙරේන වෙරානි - සම්මන්තීධ කුදාචනං <br/>
+                            අවේරේන ච සම්මන්ති - ඒස ධම්මෝ සනන්තනෝ"
+                        </h2>
+<p class="font-body-md text-on-surface-variant">— ධම්මපදය, යමක වග්ගය</p>
+</div>
+</div>
+</div>
+</section>
+<section class="py-xl">
+<div class="container-max mx-auto px-gutter">
+<div class="text-center mb-16">
+<h2 class="font-headline-lg text-headline-lg text-primary mb-4">ශිෂ්‍ය නිර්මාණ සහ බ්ලොග් අඩවිය</h2>
+<p class="font-body-md text-on-surface-variant max-w-2xl mx-auto">අපගේ දහම් පාසල් සිසුන්ගේ නිර්මාණශීලී කුසලතාවයන් ලොවටම විදහා දක්වන අවකාශය.</p>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<div class="md:col-span-8 bg-surface-container-highest rounded-3xl overflow-hidden relative min-h-[400px] flex items-end">
+<img class="absolute inset-0 w-full h-full object-cover" data-alt="Young children in white school uniforms drawing colorful art at wooden desks in a bright classroom" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBWd2ksEG1vt-1UPqMlhTF5jWA_zdNvnN-66OauqWjIZaO6_inBkPTrrtzt6Ey2L0QIXbO
+
+<!DOCTYPE html>
+
+<html class="light" lang="si"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Lexend:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary": "#ffffff",
+                    "primary": "#8f4e00",
+                    "outline-variant": "#dbc2b0",
+                    "surface-container-high": "#e9e8e4",
+                    "primary-container": "#ff9933",
+                    "on-secondary-fixed-variant": "#574500",
+                    "secondary-fixed-dim": "#e9c349",
+                    "on-tertiary-fixed": "#2c160e",
+                    "background": "#faf9f5",
+                    "surface-container-low": "#f4f4f0",
+                    "on-primary-container": "#693800",
+                    "primary-fixed-dim": "#ffb77a",
+                    "on-error-container": "#93000a",
+                    "on-error": "#ffffff",
+                    "inverse-primary": "#ffb77a",
+                    "tertiary-fixed": "#ffdbd0",
+                    "primary-fixed": "#ffdcc2",
+                    "secondary-fixed": "#ffe088",
+                    "tertiary-container": "#d0a99d",
+                    "surface-dim": "#dbdad6",
+                    "surface-container": "#efeeea",
+                    "surface-container-highest": "#e3e2df",
+                    "on-tertiary-fixed-variant": "#5d4037",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-tint": "#8f4e00",
+                    "secondary-container": "#fed65b",
+                    "inverse-surface": "#2f312e",
+                    "inverse-on-surface": "#f2f1ed",
+                    "on-secondary-container": "#745c00",
+                    "secondary": "#735c00",
+                    "outline": "#887364",
+                    "error": "#ba1a1a",
+                    "on-primary-fixed": "#2e1500",
+                    "on-tertiary-container": "#5a3d34",
+                    "error-container": "#ffdad6",
+                    "surface-variant": "#e3e2df",
+                    "on-primary-fixed-variant": "#6d3a00",
+                    "on-secondary-fixed": "#241a00",
+                    "on-background": "#1b1c1a",
+                    "on-tertiary": "#ffffff",
+                    "surface": "#faf9f5",
+                    "surface-bright": "#faf9f5",
+                    "on-surface": "#1b1c1a",
+                    "tertiary-fixed-dim": "#e7bdb1",
+                    "on-secondary": "#ffffff",
+                    "tertiary": "#77574d",
+                    "on-surface-variant": "#554336"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.25rem",
+                    "lg": "0.5rem",
+                    "xl": "0.75rem",
+                    "full": "9999px"
+            },
+            "spacing": {
+                    "md": "16px",
+                    "lg": "24px",
+                    "gutter": "24px",
+                    "sm": "8px",
+                    "container-max": "1280px",
+                    "xs": "4px",
+                    "unit": "4px",
+                    "xl": "48px"
+            },
+            "fontFamily": {
+                    "headline-md": ["Noto Serif"],
+                    "label-sm": ["Lexend"],
+                    "label-md": ["Lexend"],
+                    "display-lg": ["Noto Serif"],
+                    "headline-lg": ["Noto Serif"],
+                    "body-md": ["Lexend"],
+                    "body-lg": ["Lexend"]
+            },
+            "fontSize": {
+                    "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                    "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "600"}],
+                    "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                    "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                    "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                    "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                    "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .lotus-pattern {
+            background-image: radial-gradient(circle at 2px 2px, rgba(143, 78, 0, 0.05) 1px, transparent 0);
+            background-size: 32px 32px;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-surface font-body-md selection:bg-primary-container selection:text-on-primary-container">
+<!-- Top Navigation Bar -->
+<header class="fixed top-0 w-full z-50 border-b border-stone-200/50 bg-orange-50/90 backdrop-blur-md shadow-sm font-serif antialiased">
+<nav class="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-bold text-orange-700 tracking-tight">ධම්ම පාසල් ද්වාරය</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-stone-600 font-medium hover:text-orange-500 transition-colors duration-300" href="#">මුල් පිටුව</a>
+<a class="text-orange-700 border-b-2 border-orange-600 pb-1 font-bold" href="#">වීඩියෝ සංරක්ෂිතය</a>
+<a class="text-stone-600 font-medium hover:text-orange-500 transition-colors duration-300" href="#">ශිෂ්‍ය බ්ලොග් අඩවිය</a>
+<a class="text-stone-600 font-medium hover:text-orange-500 transition-colors duration-300" href="#">පාලක පුවරුව</a>
+<a class="text-stone-600 font-medium hover:text-orange-500 transition-colors duration-300" href="#">සම්බන්ධ වන්න</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-stone-600 hover:text-primary transition-colors">notifications</button>
+<button class="material-symbols-outlined text-stone-600 hover:text-primary transition-colors">account_circle</button>
+<button class="px-6 py-2 bg-primary text-on-primary rounded-xl font-medium active:scale-95 duration-150 shadow-lg shadow-primary/20">පිවිසෙන්න</button>
+</div>
+</nav>
+</header>
+<main class="pt-32 pb-xl px-6 max-w-7xl mx-auto lotus-pattern min-h-screen">
+<!-- Hero Section -->
+<section class="mb-xl text-center space-y-md">
+<h1 class="font-display-lg text-display-lg text-primary">වීඩියෝ සංරක්ෂිතය</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">ධර්ම දේශනා, ආගමික උත්සව සහ බොදු බැති ගී ඇතුළත් අපගේ වීඩියෝ එකතුව නරඹා අධ්‍යාත්මික සුවය ලබාගන්න.</p>
+</section>
+<!-- Category Filters -->
+<nav class="flex flex-wrap justify-center gap-md mb-xl">
+<button class="px-8 py-3 bg-secondary-container text-on-secondary-container rounded-full font-label-md border border-secondary shadow-sm transition-all hover:shadow-md">සියල්ල</button>
+<button class="px-8 py-3 bg-white text-on-surface-variant rounded-full font-label-md border border-outline-variant hover:bg-orange-50 hover:border-primary transition-all">ධර්ම දේශනා</button>
+<button class="px-8 py-3 bg-white text-on-surface-variant rounded-full font-label-md border border-outline-variant hover:bg-orange-50 hover:border-primary transition-all">විශේෂ උත්සව</button>
+<button class="px-8 py-3 bg-white text-on-surface-variant rounded-full font-label-md border border-outline-variant hover:bg-orange-50 hover:border-primary transition-all">බොදු බැති ගී</button>
+</nav>
+<!-- Wisdom Quote / Progress Section (Asymmetric Layout) -->
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-lg mb-xl">
+<div class="lg:col-span-8 bg-white p-lg rounded-xl border border-stone-100 shadow-xl shadow-stone-200/50 flex flex-col md:flex-row gap-lg items-center group overflow-hidden relative">
+<div class="w-full md:w-1/2 aspect-video overflow-hidden rounded-lg relative">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Golden Buddha statue sitting serenely in a meditation hall with soft morning sunlight filtering through incense smoke" src="https://lh3.googleusercontent.com/aida-public/AB6AXuD2XAGfpEvfsclSINYuvftRHLr9ASjrhPE_jzLsbIvD0Q79DFsXCDoeQzcRv2-_SALBwYzo6GMCUMFalHXpKQNPQtHuS1VKVCebiqjNfM-ddn_JI-kFs7OLGfybUQ5z9yU7bATdBEU70X1IvJUKG9fr9TEI1pr3dj42yCX0xpHF06j3G-AhLLXpGAQBREQH1gptdGr947REdUsLEyIO5lvZv-220VWgwiGBqKJtmRgWenKrOg5Xk21gwRnOCI34z1bqdxIaVKHjr5M"/>
+<div class="absolute inset-0 bg-black/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-white text-6xl opacity-90">play_circle</span>
+</div>
+</div>
+<div class="w-full md:w-1/2 space-y-md">
+<span class="bg-tertiary-container/30 text-on-tertiary-container px-3 py-1 rounded-full text-label-sm font-label-sm">විශේෂාංග වීඩියෝව</span>
+<h2 class="font-headline-lg text-headline-lg text-primary">සිත සුවපත් කරන භාවනාව</h2>
+<p class="text-on-surface-variant line-clamp-3">අද දවසේ කාර්යබහුල ජීවිතය තුළ මානසික සන්සුන්භාවය පවත්වා ගැනීම සඳහා අවශ්‍ය මූලික භාවනා උපදෙස් මෙහි ඇතුළත් වේ.</p>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-primary" data-weight="fill">favorite</button>
+<span class="text-label-sm text-on-surface-variant">මිනිත්තු 15 • නරඹන්නන් 1.2k</span>
+</div>
+</div>
+</div>
+<div class="lg:col-span-4 bg-surface-container-low p-lg rounded-xl border-l-4 border-secondary flex flex-col justify-center">
+<div class="material-symbols-outlined text-secondary text-3xl mb-md">format_quote</div>
+<p class="font-headline-md text-headline-md text-on-tertiary-fixed-variant italic leading-relaxed">
+                    "ධම්මෝ හවේ රක්ඛති ධම්මචාරිං"
+                </p>
+<p class="mt-4 font-body-md text-on-surface-variant">— ධර්මයෙහි හැසිරෙන්නා ධර්මය විසින්ම රකිනු ලබයි.</p>
+</div>
+</div>
+<!-- Video Repository Grid -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-lg">
+<!-- Video Card 1 -->
+<article class="bg-white rounded-xl overflow-hidden border border-stone-100 shadow-md hover:shadow-xl transition-all group">
+<div class="relative aspect-video">
+<img class="w-full h-full object-cover" data-alt="Peaceful temple grounds at sunset with orange sky reflecting on a white stupa and ancient stone pillars" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBrv9Oeei3BAa9qE-lB8fw86aG10HyjyI_rdl2xomamKdfalsAgE_J5CKybeij7ikUQjnnmw_A1B_Cl73ARQQM8CDB19wlmNc471IU2wBodycw14gMyyotunJHmbvUmaErEAjKce3vpRo9T_oNkQ-zqXQetukfkliXsntLImpMvOjLUYQvuC8mZvi1aE3BZUlc7bGlXyV5IgZUU5ykQLrQkXelTCE8NJ7UKyMA3gF8ciH8udUFwXbpmF6pp4_ZH_VFK2Dfnw4vxBn0"/>
+<div class="absolute inset-0 bg-black/10 group-hover:bg-black/30 transition-colors"></div>
+<div class="absolute bottom-2 right-2 bg-black/70 text-white text-xs px-2 py-1 rounded">24:15</div>
+<button class="absolute top-3 right-3 w-10 h-10 bg-white/90 backdrop-blur rounded-full flex items-center justify-center text-error hover:scale-110 transition-transform shadow-sm">
+<span class="material-symbols-outlined" data-weight="fill">favorite</span>
+</button>
+</div>
+<div class="p-md space-y-sm">
+<span class="text-label-sm font-label-sm text-primary uppercase tracking-wider">ධර්ම දේශනා</span>
+<h3 class="font-headline-md text-headline-md text-on-surface line-clamp-2">ජීවිතය ජය ගැනීමට බුදු දහම</h3>
+<p class="text-body-md text-on-surface-variant line-clamp-2">අතිපූජ්‍ය ස්වාමීන් වහන්සේ විසින් පවත්වනු ලබන මෙම දේශනයෙන් ජීවිතයේ අභියෝග...</p>
+<div class="pt-sm flex items-center justify-between border-t border-stone-50">
+<span class="flex items-center gap-1 text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">visibility</span> 850
+                        </span>
+<button class="text-primary font-label-md flex items-center gap-1 group/btn">
+                            නරඹන්න <span class="material-symbols-outlined group-hover/btn:translate-x-1 transition-transform">chevron_right</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Video Card 2 -->
+<article class="bg-white rounded-xl overflow-hidden border border-stone-100 shadow-md hover:shadow-xl transition-all group">
+<div class="relative aspect-video">
+<img class="w-full h-full object-cover" data-alt="Traditional oil lamps flickering in rows during a night ceremony at a Buddhist temple with warm golden light" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDXq0el3veZ2mLOKhxq95MJqwA1kw5jtKMpbvTqfjFMujEqvnDo8ssyKFMAdmPY9YZOcEib4Gto15wktWffxC3xRMtAFtiG3jJ_uOSUqGjZroLwbObtUSV2GvRV2JIM_RXpyCkAWf5i7hJPXuQWSGde3hEtaMGnF8S5Ax-AU3Yyx376pkvH-pjkIQQxVU2Af70StnVbEgkUKhrlcW3gcagUnYZtrvcQX3Rp2dbpXLJYc3lrDdUw7nhi4dNqC5Dsr5erwZ1OHuzKFUk"/>
+<div class="absolute inset-0 bg-black/10 group-hover:bg-black/30 transition-colors"></div>
+<div class="absolute bottom-2 right-2 bg-black/70 text-white text-xs px-2 py-1 rounded">45:00</div>
+<button class="absolute top-3 right-3 w-10 h-10 bg-white/90 backdrop-blur rounded-full flex items-center justify-center text-stone-400 hover:text-error hover:scale-110 transition-transform shadow-sm">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<div class="p-md space-y-sm">
+<span class="text-label-sm font-label-sm text-primary uppercase tracking-wider">විශේෂ උත්සව</span>
+<h3 class="font-headline-md text-headline-md text-on-surface line-clamp-2">වාර්ෂික ධම්ම පාසල් පූජෝත්සවය</h3>
+<p class="text-body-md text-on-surface-variant line-clamp-2">පසුගිය වසරේ පැවැත්වූ මහා පූජෝත්සවයේ විශේෂ අවස්ථා ඇතුළත් පූර්ණ වීඩියෝව මෙන්න.</p>
+<div class="pt-sm flex items-center justify-between border-t border-stone-50">
+<span class="flex items-center gap-1 text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">visibility</span> 2.4k
+                        </span>
+<button class="text-primary font-label-md flex items-center gap-1 group/btn">
+                            නරඹන්න <span class="material-symbols-outlined group-hover/btn:translate-x-1 transition-transform">chevron_right</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Video Card 3 -->
+<article class="bg-white rounded-xl overflow-hidden border border-stone-100 shadow-md hover:shadow-xl transition-all group">
+<div class="relative aspect-video">
+<img class="w-full h-full object-cover" data-alt="Close up of a wooden meditation bowl and mallet on a bamboo mat with soft background lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA6a-6h1hX91P8bb_CJXoDxrLFmEMDfNbb7OPwnbJ6_ry0Hh1NpmIsn_6fBvFiyA3gvdX8ot5Sts-dMfk0W3pFkWnK9ooBg7YSxHab4OOHpoz7xnJJucJvkRvQ-FCH9amCed4pnYdDT5xWFzR97h9JdeVP3h1Ks8V1k8g5gqQbbEJpAMG-sHG-S_BjI1q9WVueAelqoiNNNZfpNd8rQr7Zf_2KmeVKemipeHlNpJkUReSFP_l_htMvuoaHnjkxgeESW6CJoK6Nrcl4"/>
+<div class="absolute inset-0 bg-black/10 group-hover:bg-black/30 transition-colors"></div>
+<div class="absolute bottom-2 right-2 bg-black/70 text-white text-xs px-2 py-1 rounded">05:20</div>
+<button class="absolute top-3 right-3 w-10 h-10 bg-white/90 backdrop-blur rounded-full flex items-center justify-center text-stone-400 hover:text-error hover:scale-110 transition-transform shadow-sm">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<div class="p-md space-y-sm">
+<span class="text-label-sm font-label-sm text-primary uppercase tracking-wider">බොදු බැති ගී</span>
+<h3 class="font-headline-md text-headline-md text-on-surface line-clamp-2">සම්බුදු ගුණ ගීතාවලිය</h3>
+<p class="text-body-md text-on-surface-variant line-clamp-2">හදවතට දැනෙන බුදු ගුණ ගීත පෙළක් සමඟින් ඔබේ දවස ආලෝකමත් කරගන්න.</p>
+<div class="pt-sm flex items-center justify-between border-t border-stone-50">
+<span class="flex items-center gap-1 text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">visibility</span> 4.1k
+                        </span>
+<button class="text-primary font-label-md flex items-center gap-1 group/btn">
+                            නරඹන්න <span class="material-symbols-outlined group-hover/btn:translate-x-1 transition-transform">chevron_right</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Video Card 4 -->
+<article class="bg-white rounded-xl overflow-hidden border border-stone-100 shadow-md hover:shadow-xl transition-all group">
+<div class="relative aspect-video">
+<img class="w-full h-full object-cover" data-alt="Foggy morning in a tropical forest with light rays shining through tall ancient trees" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDYMfTmrZckqr0jIL6x_ZgUO1f1PtabTyyAJe5rSwLPDfUDEHaLGK3zl_81PeMj_QrfXvt19JsfJF8wg-s1hCLuSrmOc5IibpT0Ks42boTcKWhLPzlFrC5-kQPS5TCYbpqzXYvzZcXoV7-teok5B6AhK5KxjP31CRjaXMfOzahMCIESLkdsf5An0UP7GkJ2EyI-AfvFwrlQkcp1pR5KeehAEUUSgnUPhHvHYXYIOhF_fa9J_fpwk2dbuxOHiDR69rJPkLPuoXRwVaw"/>
+<div class="absolute inset-0 bg-black/10 group-hover:bg-black/30 transition-colors"></div>
+<div class="absolute bottom-2 right-2 bg-black/70 text-white text-xs px-2 py-1 rounded">32:10</div>
+<button class="absolute top-3 right-3 w-10 h-10 bg-white/90 backdrop-blur rounded-full flex items-center justify-center text-error hover:scale-110 transition-transform shadow-sm">
+<span class="material-symbols-outlined" data-weight="fill">favorite</span>
+</button>
+</div>
+<div class="p-md space-y-sm">
+<span class="text-label-sm font-label-sm text-primary uppercase tracking-wider">ධර්ම දේශනා</span>
+<h3 class="font-headline-md text-headline-md text-on-surface line-clamp-2">සංසාර මග කෙටි කරගන්නා ආකාරය</h3>
+<p class="text-body-md text-on-surface-variant line-clamp-2">චතුරාර්ය සත්‍ය පිළිබඳ ගැඹුරු හා සරල පැහැදිලි කිරීමක් මෙහි ඇතුළත් වේ.</p>
+<div class="pt-sm flex items-center justify-between border-t border-stone-50">
+<span class="flex items-center gap-1 text-label-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-sm">visibility</span> 1.5k
+                        </span>
+<button class="text-primary font-label-md flex items-center gap-1 group/btn">
+                            නරඹන්න <span class="material-symbols-outlined group-hover/btn:translate-x-1 transition-transform">chevron_right</span>
+</button>
+</div>
+</div>
+</article>
+<!-- Video Card 5 -->
+<article class="bg-white rounded-xl overflow-hidden border border-stone-100 shadow-md hover:shadow-xl transition-all group">
+<div class="relative aspect-video">
+<img class="w-full h-full object-cover" data-alt="Traditional Sri Lankan moonstone or Sandakada Pahana carved into stone floor with intricate patterns" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDJZ7tEzO9TeqgmXtbeffhRXd6CtiPWJ9nveuLUlY1hYaAwOg3XFmsk8ATUk1z3X1QffHZyhxMLAue3vMDiteXKJvNH3yxLaLunXPkZBR8kkphc9HHhvgguqytc4CSjieD8z_Xu0QJrMJI63x0CQniOG0S8L6Mi92F8oqYVvbY-vShwj3qQ3avxhAklBZwCSjYvXRcUXxLNmDyfk_NKI0qrdrHQXGcIRvTSdcnTJ7Pjju26n9u_iWg-gtYiC77-ggCRXCGifhYtudw"/>
+<div class="absolute inset-0 bg-black/10 group-hover:bg-black/30 transition-colors"></div>
+<div class="absolute bottom-2 right-2 bg-black/70 text-white text-xs px-2 py-1 rounded">18:40</div>
+<button class="absolute top-3 right-3 w-10 h-10 bg-white/90 backdrop-blur rounded-full flex items-center justify-center text-stone-400 hover:text-error hover:scale-110 transition-transform shadow-sm">
+<span class="material-symbols-outlined">favorite</span>
+</button>
+</div>
+<div class="p-md space-y-sm">
+<span class="text-label-sm font-label-sm text-primary uppercase tracking-wider">විශේෂ උත්සව</span>
+<h3 class="font-headline-md text-headline-md text-on-surface line-clamp-2">පුරාවිද්‍යා ස්ථාන හා බුදු දහම</h3>
+<p class="text-body-md text-on-surface-variant line-clamp-2">අපගේ උරුමය පිළිබඳව වර්තමාන පරපුර දැනුවත් කිරීමේ විශේෂ වැඩසටහන.</p>
+<div class="pt-sm flex items-center justify-between border-t border-st
+<!DOCTYPE html>
+
+<html class="light" lang="si"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ශිෂ්‍ය බ්ලොග් අඩවිය - ධම්ම පාසල් ද්වාරය</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Lexend:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary": "#ffffff",
+                        "primary": "#8f4e00",
+                        "outline-variant": "#dbc2b0",
+                        "surface-container-high": "#e9e8e4",
+                        "primary-container": "#ff9933",
+                        "on-secondary-fixed-variant": "#574500",
+                        "secondary-fixed-dim": "#e9c349",
+                        "on-tertiary-fixed": "#2c160e",
+                        "background": "#faf9f5",
+                        "surface-container-low": "#f4f4f0",
+                        "on-primary-container": "#693800",
+                        "primary-fixed-dim": "#ffb77a",
+                        "on-error-container": "#93000a",
+                        "on-error": "#ffffff",
+                        "inverse-primary": "#ffb77a",
+                        "tertiary-fixed": "#ffdbd0",
+                        "primary-fixed": "#ffdcc2",
+                        "secondary-fixed": "#ffe088",
+                        "tertiary-container": "#d0a99d",
+                        "surface-dim": "#dbdad6",
+                        "surface-container": "#efeeea",
+                        "surface-container-highest": "#e3e2df",
+                        "on-tertiary-fixed-variant": "#5d4037",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#8f4e00",
+                        "secondary-container": "#fed65b",
+                        "inverse-surface": "#2f312e",
+                        "inverse-on-surface": "#f2f1ed",
+                        "on-secondary-container": "#745c00",
+                        "secondary": "#735c00",
+                        "outline": "#887364",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed": "#2e1500",
+                        "on-tertiary-container": "#5a3d34",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#e3e2df",
+                        "on-primary-fixed-variant": "#6d3a00",
+                        "on-secondary-fixed": "#241a00",
+                        "on-background": "#1b1c1a",
+                        "on-tertiary": "#ffffff",
+                        "surface": "#faf9f5",
+                        "surface-bright": "#faf9f5",
+                        "on-surface": "#1b1c1a",
+                        "tertiary-fixed-dim": "#e7bdb1",
+                        "on-secondary": "#ffffff",
+                        "tertiary": "#77574d",
+                        "on-surface-variant": "#554336"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "16px",
+                        "lg": "24px",
+                        "gutter": "24px",
+                        "sm": "8px",
+                        "container-max": "1280px",
+                        "xs": "4px",
+                        "unit": "4px",
+                        "xl": "48px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Noto Serif"],
+                        "label-sm": ["Lexend"],
+                        "label-md": ["Lexend"],
+                        "display-lg": ["Noto Serif"],
+                        "headline-lg": ["Noto Serif"],
+                        "body-md": ["Lexend"],
+                        "body-lg": ["Lexend"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "600"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .pattern-bg {
+            background-image: radial-gradient(circle at 2px 2px, rgba(143, 78, 0, 0.05) 1px, transparent 0);
+            background-size: 24px 24px;
+        }
+        .lotus-gradient {
+            background: linear-gradient(135deg, #ff9933 0%, #8f4e00 100%);
+        }
+        .wisdom-card {
+            border-left: 4px solid #fed65b;
+            box-shadow: 0 4px 20px -2px rgba(93, 64, 55, 0.08);
+        }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-surface pattern-bg min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<header class="bg-orange-50/90 backdrop-blur-md fixed top-0 w-full z-50 border-b border-stone-200/50 shadow-sm font-serif antialiased">
+<nav class="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-bold text-orange-700 tracking-tight">ධම්ම පාසල් ද්වාරය</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-stone-600 font-medium hover:text-orange-500 transition-colors duration-300 active:scale-95 duration-150" href="#">මුල් පිටුව</a>
+<a class="text-stone-600 font-medium hover:text-orange-500 transition-colors duration-300 active:scale-95 duration-150" href="#">වීඩියෝ සංරක්ෂිතය</a>
+<a class="text-orange-700 border-b-2 border-orange-600 pb-1 font-bold active:scale-95 duration-150" href="#">ශිෂ්‍ය බ්ලොග් අඩවිය</a>
+<a class="text-stone-600 font-medium hover:text-orange-500 transition-colors duration-300 active:scale-95 duration-150" href="#">පාලක පුවරුව</a>
+<a class="text-stone-600 font-medium hover:text-orange-500 transition-colors duration-300 active:scale-95 duration-150" href="#">සම්බන්ධ වන්න</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-stone-600 hover:text-orange-600 transition-colors" data-icon="notifications">notifications</button>
+<button class="material-symbols-outlined text-stone-600 hover:text-orange-600 transition-colors" data-icon="account_circle">account_circle</button>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-md hover:bg-on-primary-container transition-all active:scale-95">පිවිසෙන්න</button>
+</div>
+</nav>
+</header>
+<main class="pt-32 pb-xl px-gutter max-w-7xl mx-auto w-full">
+<!-- Hero Section -->
+<section class="mb-xl text-center">
+<h1 class="font-display-lg text-display-lg text-primary mb-md">ශිෂ්‍ය නිර්මාණ සහ අදහස්</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">ධර්මයේ ආලෝකයෙන් පෝෂණය වූ හදවත්වලින් උපන් නිර්මාණාත්මක සිතුවිලි සහ අත්දැකීම් මෙහිදී ඔබට කියවිය හැකිය.</p>
+</section>
+<!-- Bento Grid for Articles -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Featured Article -->
+<article class="md:col-span-8 bg-surface-container-lowest rounded-xl overflow-hidden wisdom-card group">
+<div class="relative h-96 overflow-hidden">
+<img alt="Sunrise over a peaceful Buddhist temple with golden stupa" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="peaceful sunrise over a traditional buddhist temple with a golden stupa in the background and misty mountains" src="https://lh3.googleusercontent.com/aida-public/AB6AXuC8Zui7hXM4ICdpMxsnldMd5fPWdy4s6NC8Mqr3xqpmKmhHhm8W549fuTYp1dm7xpZZV8fwIhASGhZBQwzQ5qhc2PQRcOtKtVMsdTnvF9xRlJOEd_53ttPF2QAieM5kZI8iuOEVzMJh30uLX0sq7xotHonNt47sjmixCbS9ec--tXSC_updNi5okMXj_xGoU85scHjQbxzQcA9XQMjjkoOjpACyFgpnuxcbhSMNfZbCJCq0oWQy9gxJOXcdNQ3ecSIYO4tR637iEWM"/>
+<div class="absolute top-4 right-4 bg-surface-container-lowest/80 backdrop-blur-sm p-2 rounded-full shadow-sm cursor-pointer hover:bg-white transition-colors">
+<span class="material-symbols-outlined text-primary" data-icon="favorite">favorite</span>
+</div>
+</div>
+<div class="p-lg">
+<span class="font-label-sm text-primary uppercase tracking-widest mb-sm block">විශේෂාංග ලිපිය</span>
+<h2 class="font-headline-lg text-headline-lg mb-md text-on-surface group-hover:text-primary transition-colors">සිත නිවන දහම් මඟ: යොවුන් වියේ අපට ධර්මයේ ඇති වටිනාකම</h2>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg line-clamp-3">වර්තමාන වේගවත් ලෝකයේ අතරමං වන අපගේ සිත්වලට සහනයක් ලබා දෙන්නේ කෙසේද? දහම් පාසල් අධ්‍යාපනය තුළින් අප ලබන හික්මීම අපගේ එදිනෙදා ජීවිතයට මනා පිටුවහලක් වේ.</p>
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center font-bold text-on-secondary-container">සී</div>
+<div>
+<p class="font-label-md text-on-surface">සඳුනි ඉසංකා</p>
+<p class="text-xs text-on-surface-variant">2024 නොවැම්බර් 15</p>
+</div>
+</div>
+<button class="flex items-center gap-2 text-primary font-label-md group-hover:gap-4 transition-all">තව කියවන්න <span class="material-symbols-outlined">arrow_forward</span></button>
+</div>
+</div>
+</article>
+<!-- Wisdom Quote Container -->
+<aside class="md:col-span-4 flex flex-col gap-gutter">
+<div class="bg-primary text-on-primary p-lg rounded-xl flex flex-col justify-center items-center text-center wisdom-card border-none lotus-gradient">
+<span class="material-symbols-outlined text-4xl mb-md" data-icon="auto_awesome">auto_awesome</span>
+<p class="font-headline-md italic mb-lg">"අත්තාහි අත්තනෝ නාථෝ - තමාට තමාම පිහිට කරගන්න."</p>
+<p class="font-label-sm opacity-80 uppercase tracking-widest">- ධම්මපදය -</p>
+</div>
+<div class="bg-surface-container-high p-lg rounded-xl flex-1 flex flex-col justify-between">
+<div>
+<h3 class="font-headline-md text-on-surface mb-sm">කර්තෘ මණ්ඩලය</h3>
+<p class="font-body-md text-on-surface-variant">ඔබගේ ලිපි, කවි හෝ චිත්‍ර අප වෙත යොමු කිරීමට පහත බොත්තම භාවිතා කරන්න.</p>
+</div>
+<button class="mt-lg w-full py-3 bg-on-surface text-surface rounded-lg font-label-md hover:bg-stone-800 transition-colors flex items-center justify-center gap-2">
+<span class="material-symbols-outlined text-sm">edit</span> නිර්මාණයක් එවන්න
+                    </button>
+</div>
+</aside>
+<!-- Regular Articles Grid -->
+<div class="md:col-span-12 grid grid-cols-1 md:grid-cols-3 gap-gutter">
+<!-- Article Card 1 -->
+<article class="bg-surface-container-lowest rounded-xl overflow-hidden wisdom-card group flex flex-col">
+<div class="relative h-56">
+<img alt="Student hand writing with a pencil" class="w-full h-full object-cover" data-alt="close up of a student writing in a notebook with a pencil in soft natural sunlight on a wooden table" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA67IPqMfdmabiUsEXTNQa6osoR7BD993_n1oD94PhjaRpdKuNZpBBwTkyPHT6qEDo5UFwKNYdjNYFiCoO-YJMqB9pPuEbiASIOBS5HTmguInihXSNFzw96ftsnBn9n29WuIdyoqI9ZeJFB6QzbZhQJl3-tDN033GnzSl8LjenUvqvvhKCQ2g0nG_cmUh0n5-Y9hEZyi5VcdzeGt-gnV-TMBluHrQt6a-1BfBxYTrE68hL80QWH75CiX4hb7SPsSTAvLI318EfRouk"/>
+<div class="absolute top-3 right-3 bg-surface-container-lowest/80 backdrop-blur-sm p-1.5 rounded-full shadow-sm cursor-pointer hover:bg-white">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="favorite">favorite</span>
+</div>
+</div>
+<div class="p-md flex flex-col flex-1">
+<span class="font-label-sm text-secondary mb-xs">අත්දැකීම්</span>
+<h3 class="font-headline-md text-on-surface mb-md line-clamp-2">මගේ දහම් පාසල් දිවිය: හැරවුම් ලක්ෂයක්</h3>
+<p class="font-body-md text-on-surface-variant mb-lg line-clamp-2">දහම් පාසල් යෑමෙන් මාගේ චරිත සංවර්ධනයට ලැබුණු පිටුවහල අතිමහත්ය...</p>
+<div class="mt-auto flex items-center gap-3 pt-md border-t border-surface-variant">
+<div class="w-8 h-8 rounded-full bg-primary-fixed flex items-center justify-center font-bold text-on-primary-fixed text-xs">කේ</div>
+<div>
+<p class="font-label-sm text-on-surface">කසුන් පෙරේරා</p>
+<p class="text-[10px] text-on-surface-variant uppercase">පැය 2කට පෙර</p>
+</div>
+</div>
+</div>
+</article>
+<!-- Article Card 2 -->
+<article class="bg-surface-container-lowest rounded-xl overflow-hidden wisdom-card group flex flex-col">
+<div class="relative h-56">
+<img alt="Traditional oil lamp lit with a warm glow" class="w-full h-full object-cover" data-alt="a traditional clay oil lamp lit with a beautiful warm orange flame at twilight with soft bokeh background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJW5qC4J5n0WXYzGBD0P3Orokvx-Hcp3FdvMX9VDb7sm4uUEb5z5klESHckaX_Xm-KijD1uSJBeNXvhZRb9nsB6H3yOe3iMG0km5aTmwga32gVY9ccWgHDQ20Qnejnu9cCNFx6OIv3lzCORScfvWA5vQ76u2xPE5f_XI3isfdz3NkXkPYsmJJzEjP2zHCaWT-dOL9YFnQCn7k9_oaGKVRQhUj8iw08LaJZldDZeX9KQ6PPIZAW8XL13dzR1D0xZNUvkWeC6DZe_gA"/>
+<div class="absolute top-3 right-3 bg-surface-container-lowest/80 backdrop-blur-sm p-1.5 rounded-full shadow-sm cursor-pointer hover:bg-white">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="favorite">favorite</span>
+</div>
+</div>
+<div class="p-md flex flex-col flex-1">
+<span class="font-label-sm text-secondary mb-xs">පද්‍ය නිර්මාණ</span>
+<h3 class="font-headline-md text-on-surface mb-md line-clamp-2">වැව් ඉවුරේ සිසිලස සහ ධර්මයේ සිසිලස</h3>
+<p class="font-body-md text-on-surface-variant mb-lg line-clamp-2">නිසල වැව් ඉවුරේ සිටින විට දැනෙන සුවය ධර්මය අවබෝධ කරගන්නා විට ද...</p>
+<div class="mt-auto flex items-center gap-3 pt-md border-t border-surface-variant">
+<div class="w-8 h-8 rounded-full bg-tertiary-fixed flex items-center justify-center font-bold text-on-tertiary-fixed text-xs">අයි</div>
+<div>
+<p class="font-label-sm text-on-surface">අමාලි ඉන්ද්‍රචාපා</p>
+<p class="text-[10px] text-on-surface-variant uppercase">දිනකට පෙර</p>
+</div>
+</div>
+</div>
+</article>
+<!-- Article Card 3 -->
+<article class="bg-surface-container-lowest rounded-xl overflow-hidden wisdom-card group flex flex-col">
+<div class="relative h-56">
+<img alt="Close up of a lotus flower in a pond" class="w-full h-full object-cover" data-alt="beautiful pink lotus flower in full bloom floating in a calm pond with green lily pads around it" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBsbnv7BkoxAU6fTsbrRTfBTUIF8rnV3aGySDxLg8z9lPB6iJ5xMGdb7xp2koc5THiSxWT7TpBCgeTL4KiSo8Ac1RFui-2cxlx0Rv3OMsZBw96M2FUSX285n27c1tjeA09DrS3mil0Ff_d1dPlNzHZheN0bAzyDFy68kaqrD7zFZEDsuNt06R9xR7FKvRFovc2iCy9URmPey1bCuK_yShZyUCAoDFY7eBzb1WzGRJ2gUCKU4et69ZVyffX_TrMLR1WKc7RgiTKWBDg"/>
+<div class="absolute top-3 right-3 bg-surface-container-lowest/80 backdrop-blur-sm p-1.5 rounded-full shadow-sm cursor-pointer hover:bg-white">
+<span class="material-symbols-outlined text-primary text-sm" data-icon="favorite" style="font-variation-settings: 'FILL' 1;">favorite</span>
+</div>
+</div>
+<div class="p-md flex flex-col flex-1">
+<span class="font-label-sm text-secondary mb-xs">ධර්ම කරුණු</span>
+<h3 class="font-headline-md text-on-surface mb-md line-clamp-2">නෙළුමක් සේ ලොව තුළ නොගෑවී ජීවත්වීම</h3>
+<p class="font-body-md text-on-surface-variant mb-lg line-clamp-2">මඩෙහි ඉපිද මඩෙහි නොගෑවී අහසට නැගෙන නෙළුම අපට ලබාදෙන පාඩම...</p>
+<div class="mt-auto flex items-center gap-3 pt-md border-t border-surface-variant">
+<div class="w-8 h-8 rounded-full bg-secondary-fixed flex items-center justify-center font-bold text-on-secondary-fixed text-xs">එන්</div>
+<div>
+<p class="font-label-sm text-on-surface">නිපුන් සොයිසා</p>
+<p class="text-[10px] text-on-surface-variant uppercase">දින 2කට පෙර</p>
+</div>
+</div>
+</div>
+</article>
+</div>
+</div>
+<!-- Pagination or Load More -->
+<div class="mt-xl text-center">
+<button class="px-lg py-3 border-2 border-outline-variant text-on-surface-variant rounded-full font-label-md hover:bg-surface-container-high transition-all active:scale-95">තවත් ලිපි කියවන්න</button>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 mt-auto bg-stone-100 border-t border-stone-200 font-serif text-sm tracking-wide">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6 px-8 max-w-7xl mx-auto">
+<div class="font-bold text-orange-800">ධම්ම පාසල් ද්වාරය</div>
+<div class="flex flex-wrap justify-center gap-6">
+<a class="text-stone-500 hover:text-orange-600 underline underline-offset-4 transition-opacity opacity-90 hover:opacity-100" href="#">රහස්‍යතා ප්‍රතිපත්තිය</a>
+<a class="text-stone-500 hover:text-orange-600 underline underline-offset-4 transition-opacity opacity-90 hover:opacity-100" href="#">භාවිත නියමයන්</a>
+<a class="text-stone-500 hover:text-orange-600 underline underline-offset-4 transition-opacity opacity-90 hover:opacity-100" href="#">සිතියම</a>
+</div>
+<p class="text-stone-500">© 2024 සියලුම හිමිකම් ඇවිරිණි - ධම්ම පාසල් අධ්‍යාපන ඒකකය</p>
+</div>
+</footer>
+<!-- FAB (Suppressed based on context, but let's assume we want a quick search or top) -->
+<div class="fixed bottom-8 right-8">
+<button class="bg-primary text-on-primary w-14 h-14 rounded-full shadow-lg flex items-center justify-center hover:scale-110 active:scale-95 transition-transform">
+<span class="material-symbols-outlined" data-icon="search">search</span>
+</button>
+</div>
+</body></html>
+<!DOCTYPE html>
+
+<html class="light" lang="si"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Lexend:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            font-family: 'Lexend', sans-serif;
+            background-color: #faf9f5;
+        }
+        .serif-font {
+            font-family: 'Noto Serif', serif;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+          darkMode: "class",
+          theme: {
+            extend: {
+              "colors": {
+                      "on-primary": "#ffffff",
+                      "primary": "#8f4e00",
+                      "outline-variant": "#dbc2b0",
+                      "surface-container-high": "#e9e8e4",
+                      "primary-container": "#ff9933",
+                      "on-secondary-fixed-variant": "#574500",
+                      "secondary-fixed-dim": "#e9c349",
+                      "on-tertiary-fixed": "#2c160e",
+                      "background": "#faf9f5",
+                      "surface-container-low": "#f4f4f0",
+                      "on-primary-container": "#693800",
+                      "primary-fixed-dim": "#ffb77a",
+                      "on-error-container": "#93000a",
+                      "on-error": "#ffffff",
+                      "inverse-primary": "#ffb77a",
+                      "tertiary-fixed": "#ffdbd0",
+                      "primary-fixed": "#ffdcc2",
+                      "secondary-fixed": "#ffe088",
+                      "tertiary-container": "#d0a99d",
+                      "surface-dim": "#dbdad6",
+                      "surface-container": "#efeeea",
+                      "surface-container-highest": "#e3e2df",
+                      "on-tertiary-fixed-variant": "#5d4037",
+                      "surface-container-lowest": "#ffffff",
+                      "surface-tint": "#8f4e00",
+                      "secondary-container": "#fed65b",
+                      "inverse-surface": "#2f312e",
+                      "inverse-on-surface": "#f2f1ed",
+                      "on-secondary-container": "#745c00",
+                      "secondary": "#735c00",
+                      "outline": "#887364",
+                      "error": "#ba1a1a",
+                      "on-primary-fixed": "#2e1500",
+                      "on-tertiary-container": "#5a3d34",
+                      "error-container": "#ffdad6",
+                      "surface-variant": "#e3e2df",
+                      "on-primary-fixed-variant": "#6d3a00",
+                      "on-secondary-fixed": "#241a00",
+                      "on-background": "#1b1c1a",
+                      "on-tertiary": "#ffffff",
+                      "surface": "#faf9f5",
+                      "surface-bright": "#faf9f5",
+                      "on-surface": "#1b1c1a",
+                      "tertiary-fixed-dim": "#e7bdb1",
+                      "on-secondary": "#ffffff",
+                      "tertiary": "#77574d",
+                      "on-surface-variant": "#554336"
+              },
+              "borderRadius": {
+                      "DEFAULT": "0.25rem",
+                      "lg": "0.5rem",
+                      "xl": "0.75rem",
+                      "full": "9999px"
+              },
+              "spacing": {
+                      "md": "16px",
+                      "lg": "24px",
+                      "gutter": "24px",
+                      "sm": "8px",
+                      "container-max": "1280px",
+                      "xs": "4px",
+                      "unit": "4px",
+                      "xl": "48px"
+              },
+              "fontFamily": {
+                      "headline-md": ["Noto Serif"],
+                      "label-sm": ["Lexend"],
+                      "label-md": ["Lexend"],
+                      "display-lg": ["Noto Serif"],
+                      "headline-lg": ["Noto Serif"],
+                      "body-md": ["Lexend"],
+                      "body-lg": ["Lexend"]
+              },
+              "fontSize": {
+                      "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                      "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "600"}],
+                      "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                      "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                      "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                      "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                      "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+              }
+            },
+          },
+        }
+    </script>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col">
+<!-- TopNavBar -->
+<nav class="bg-orange-50/90 dark:bg-stone-950/90 backdrop-blur-md fixed top-0 w-full z-50 border-b border-stone-200/50 dark:border-stone-800 shadow-sm font-serif antialiased">
+<div class="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-bold text-orange-700 dark:text-orange-400 tracking-tight">ධම්ම පාසල් ද්වාරය</div>
+<div class="hidden md:flex items-center space-x-8">
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-orange-500 transition-colors duration-300" href="#">මුල් පිටුව</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-orange-500 transition-colors duration-300" href="#">වීඩියෝ සංරක්ෂිතය</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-orange-500 transition-colors duration-300" href="#">ශිෂ්‍ය බ්ලොග් අඩවිය</a>
+<a class="text-orange-700 dark:text-orange-400 border-b-2 border-orange-600 pb-1 font-bold" href="#">පාලක පුවරුව</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-orange-500 transition-colors duration-300" href="#">සම්බන්ධ වන්න</a>
+</div>
+<div class="flex items-center space-x-4">
+<button class="p-2 text-stone-600 hover:bg-orange-100 rounded-full transition-colors active:scale-95 duration-150">
+<span class="material-symbols-outlined">notifications</span>
+</button>
+<button class="p-2 text-stone-600 hover:bg-orange-100 rounded-full transition-colors active:scale-95 duration-150">
+<span class="material-symbols-outlined">account_circle</span>
+</button>
+<button class="bg-orange-600 text-white px-6 py-2 rounded-full font-bold shadow-md hover:bg-orange-700 active:scale-95 duration-150">පිටවන්න</button>
+</div>
+</div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="pt-24 pb-12 px-6 max-w-7xl mx-auto w-full flex-grow">
+<!-- Dashboard Header -->
+<header class="mb-12 flex flex-col md:flex-row md:items-end justify-between gap-6">
+<div>
+<h1 class="font-headline-lg text-headline-lg text-primary mb-2">මාධ්‍ය ඒකක පාලක පුවරුව</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">නව මාධ්‍ය අන්තර්ගතයන් කළමනාකරණය සහ සහයෝගීතා මෙවලම්.</p>
+</div>
+<div class="flex gap-4">
+<button class="flex items-center gap-2 bg-surface-container-high text-on-surface-variant px-5 py-3 rounded-xl border border-outline-variant hover:bg-surface-variant transition-all font-label-md text-label-md">
+<span class="material-symbols-outlined">description</span>
+                    ලිපියක් එක් කරන්න
+                </button>
+<button class="flex items-center gap-2 bg-primary text-on-primary px-5 py-3 rounded-xl shadow-lg shadow-primary/20 hover:bg-on-primary-fixed-variant transition-all font-label-md text-label-md">
+<span class="material-symbols-outlined">video_call</span>
+                    වීඩියෝවක් එක් කරන්න
+                </button>
+</div>
+</header>
+<!-- Bento Grid Layout -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Stats Row -->
+<div class="md:col-span-4 bg-surface-container-lowest p-lg rounded-xl border border-stone-100 shadow-[0_8px_30px_rgb(93,64,55,0.05)]">
+<div class="flex items-center justify-between mb-4">
+<span class="material-symbols-outlined text-secondary-container bg-secondary-fixed p-3 rounded-lg">visibility</span>
+<span class="text-xs font-bold text-green-600 bg-green-50 px-2 py-1 rounded">+12%</span>
+</div>
+<h3 class="font-label-sm text-label-sm text-on-surface-variant mb-1">සමස්ත නැරඹුම්</h3>
+<p class="font-headline-md text-headline-md text-primary">124,802</p>
+</div>
+<div class="md:col-span-4 bg-surface-container-lowest p-lg rounded-xl border border-stone-100 shadow-[0_8px_30px_rgb(93,64,55,0.05)]">
+<div class="flex items-center justify-between mb-4">
+<span class="material-symbols-outlined text-tertiary bg-tertiary-fixed p-3 rounded-lg">movie</span>
+<span class="text-xs font-bold text-orange-600 bg-orange-50 px-2 py-1 rounded">+5</span>
+</div>
+<h3 class="font-label-sm text-label-sm text-on-surface-variant mb-1">සජීවී වීඩියෝ</h3>
+<p class="font-headline-md text-headline-md text-primary">84</p>
+</div>
+<div class="md:col-span-4 bg-surface-container-lowest p-lg rounded-xl border border-stone-100 shadow-[0_8px_30px_rgb(93,64,55,0.05)]">
+<div class="flex items-center justify-between mb-4">
+<span class="material-symbols-outlined text-primary bg-primary-fixed p-3 rounded-lg">group</span>
+<span class="text-xs font-bold text-blue-600 bg-blue-50 px-2 py-1 rounded">සජීවී</span>
+</div>
+<h3 class="font-label-sm text-label-sm text-on-surface-variant mb-1">ක්‍රියාකාරී සාමාජිකයින්</h3>
+<p class="font-headline-md text-headline-md text-primary">12</p>
+</div>
+<!-- Main Content Management Area -->
+<div class="md:col-span-8 bg-surface-container-lowest p-lg rounded-xl border border-stone-100 shadow-[0_8px_30px_rgb(93,64,55,0.05)]">
+<div class="flex justify-between items-center mb-8">
+<h2 class="font-headline-md text-headline-md text-on-surface">පෙළ ගැසෙන අන්තර්ගතයන්</h2>
+<button class="text-primary font-label-md text-label-md flex items-center gap-1 hover:underline">සියල්ල බලන්න <span class="material-symbols-outlined text-sm">arrow_forward</span></button>
+</div>
+<div class="space-y-4">
+<!-- Media Item -->
+<div class="group flex items-center gap-4 p-4 rounded-xl border border-transparent hover:border-outline-variant hover:bg-surface-container-low transition-all">
+<div class="w-24 h-16 rounded-lg bg-stone-200 overflow-hidden relative">
+<img class="w-full h-full object-cover" data-alt="Close up of a golden Buddha statue with soft incense smoke in a serene temple environment" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAkqMKzPNg-NqIpaQaSL0hs5UR7qtIAcbz_Jg4zPbuGH9sClh7hRKQ99fS5VsSPYPrwGEYdkTOu1EJocUVbJIeEpcpXsq8YhLaOvn2uRe3YKhx6hjDQcpA6ji0WnIGNNxH9dOOg8DuSUhvVxFhqH-BrqHO0Fgr6K1H_2aw0BkXLOn0zw2VsG71LO0TohaUEygoNuRpY8b3F6FcrHNUvQOvvpPeJxBEysDLWYnmawsXihAF22WwGnxdlfSbalxuuWZtpMdNL4Uo3-bI"/>
+<div class="absolute inset-0 bg-black/20 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-white">play_circle</span>
+</div>
+</div>
+<div class="flex-grow">
+<h4 class="font-label-md text-label-md text-on-surface mb-1">වෙසක් පෝය සජීවී විකාශය</h4>
+<div class="flex items-center gap-4">
+<span class="text-xs text-on-surface-variant flex items-center gap-1"><span class="material-symbols-outlined text-xs">calendar_today</span> 2024 මැයි 22</span>
+<span class="text-xs text-primary font-bold px-2 py-0.5 bg-primary-fixed rounded">සංස්කරණය වෙමින්</span>
+</div>
+</div>
+<div class="flex gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined">edit</span></button>
+<button class="p-2 text-on-surface-variant hover:text-error transition-colors"><span class="material-symbols-outlined">delete</span></button>
+</div>
+</div>
+<!-- Media Item -->
+<div class="group flex items-center gap-4 p-4 rounded-xl border border-transparent hover:border-outline-variant hover:bg-surface-container-low transition-all">
+<div class="w-24 h-16 rounded-lg bg-stone-200 overflow-hidden">
+<img class="w-full h-full object-cover" data-alt="Handwritten ancient palm leaf manuscript with traditional Sri Lankan script and scholarly items" src="https://lh3.googleusercontent.com/aida-public/AB6AXuA5-FYfriO7zVTsKGfi2Rr3RCDyQRttC_pdf6h2P4YkmDfMHAhVyeEJCnzkmpVuACnkhztFgIJC7mHD1v_PNFeor7XIFnP1EQXuJiONCH18CqDwWVaFTLhXuvWNFB3CESjEOgOYgPoL0cnD63TgiQ8Ex2LlLZzmLXshean0hGnD1LbxLopqmMngwGL171siKMnb7RNTsDOzQ9PbfgOVOyy-navqhh0DQsdfOPdcR9FoJvbh5LvgAuW-0NKqKZprITYaeXWJBPdTy00"/>
+</div>
+<div class="flex-grow">
+<h4 class="font-label-md text-label-md text-on-surface mb-1">නව ධර්ම සංග්‍රහය - ලිපිය</h4>
+<div class="flex items-center gap-4">
+<span class="text-xs text-on-surface-variant flex items-center gap-1"><span class="material-symbols-outlined text-xs">calendar_today</span> 2024 මැයි 18</span>
+<span class="text-xs text-secondary-fixed-dim font-bold px-2 py-0.5 bg-secondary-container/20 rounded">සමාලෝචනයට</span>
+</div>
+</div>
+<div class="flex gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined">edit</span></button>
+<button class="p-2 text-on-surface-variant hover:text-error transition-colors"><span class="material-symbols-outlined">delete</span></button>
+</div>
+</div>
+<!-- Media Item -->
+<div class="group flex items-center gap-4 p-4 rounded-xl border border-transparent hover:border-outline-variant hover:bg-surface-container-low transition-all">
+<div class="w-24 h-16 rounded-lg bg-stone-200 overflow-hidden relative">
+<img class="w-full h-full object-cover" data-alt="A group of young students in white traditional clothing sitting on mats in a quiet Buddhist classroom" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDZBiYkV6R2ZBwVoHtYYhKuooQm5o4qGrjXPjevCP-8wcWdcyXlRcusGrsQELeMi3WZTPKC91q4Rfk_vpjTOdPR78oWFjuvtZPcm_W2XqikMHGAtTxH-Z1O6LeNmcHATw5JgMgY2bS8y40GTd_z_VB9Xoj2tTgY0feMKDApx11QVBDlzv-qMBoWUQTgVIl76qlJtmQ8_bOm4IZoqIvLRSeJEHms3yJn9HnBJdSP31MaVC0mlsory_ol6rr7nAgNqb3Zpq8ER2G5mdA"/>
+<div class="absolute inset-0 bg-black/20 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="material-symbols-outlined text-white">play_circle</span>
+</div>
+</div>
+<div class="flex-grow">
+<h4 class="font-label-md text-label-md text-on-surface mb-1">දහම් පාසල් ප්‍රවෘත්ති සංග්‍රහය</h4>
+<div class="flex items-center gap-4">
+<span class="text-xs text-on-surface-variant flex items-center gap-1"><span class="material-symbols-outlined text-xs">calendar_today</span> 2024 මැයි 15</span>
+<span class="text-xs text-on-secondary-container font-bold px-2 py-0.5 bg-secondary-container rounded">ප්‍රකාශිතයි</span>
+</div>
+</div>
+<div class="flex gap-2 opacity-0 group-hover:opacity-100 transition-opacity">
+<button class="p-2 text-on-surface-variant hover:text-primary transition-colors"><span class="material-symbols-outlined">edit</span></button>
+<button class="p-2 text-on-surface-variant hover:text-error transition-colors"><span class="material-symbols-outlined">delete</span></button>
+</div>
+</div>
+</div>
+</div>
+<!-- Collaboration Tool (Right Sidebar) -->
+<div class="md:col-span-4 flex flex-col gap-gutter">
+<!-- Collaborative Tools -->
+<div class="bg-primary-container/10 p-lg rounded-xl border border-primary-container/20 shadow-sm">
+<h3 class="font-headline-md text-headline-md text-on-primary-container mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined">forum</span>
+                        සන්නිවේදනය
+                    </h3>
+<div class="space-y-4">
+<div class="bg-surface-container-lowest p-4 rounded-lg shadow-sm border border-stone-100">
+<div class="flex items-center gap-3 mb-2">
+<div class="w-8 h-8 rounded-full bg-orange-200 flex items-center justify-center font-bold text-orange-700 text-xs">ආශා</div>
+<span class="text-xs font-bold text-on-surface">ආශා පෙරේරා</span>
+<span class="text-[10px] text-on-surface-variant ml-auto">පැය 1කට පෙර</span>
+</div>
+<p class="text-sm text-on-surface-variant">නව වීඩියෝවේ සංස්කරණ කටයුතු අවසන් ද?</p>
+</div>
+<div class="bg-surface-container-lowest p-4 rounded-lg shadow-sm border border-stone-100">
+<div class="flex items-center gap-3 mb-2">
+<div class="w-8 h-8 rounded-full bg-amber-200 flex items-center justify-center font-bold text-amber-700 text-xs">සුනිල්</div>
+<span class="text-xs font-bold text-on-surface">සුනිල් ශාන්ත</span>
+<span class="text-[10px] text-on-surface-variant ml-auto">පැය 2කට පෙර</span>
+</div>
+<p class="text-sm text-on-surface-variant">ලිපිය සමාලෝචනය සඳහා සූදානම්.</p>
+</div>
+</div>
+<div class="mt-6 flex items-center gap-2">
+<input class="flex-grow bg-surface-container-lowest border border-outline-variant rounded-full px-4 py-2 text-sm focus:ring-2 focus:ring-primary focus:outline-none" placeholder="පණිවිඩයක් ලියන්න..." type="text"/>
+<button class="bg-primary text-on-primary p-2 rounded-full active:scale-95 transition-all">
+<span class="material-symbols-outlined text-sm">send</span>
+</button>
+</div>
+</div>
+<!-- Progress Pillars -->
+<div class="bg-surface-container-lowest p-lg rounded-xl border border-stone-100 shadow-sm">
+<h3 class="font-label-md text-label-md text-on-surface mb-6">මාසික ඉලක්ක ප්‍රගතිය</h3>
+<div class="space-y-6">
+<div>
+<div class="flex justify-between text-xs mb-2">
+<span class="text-on-surface-variant font-medium">වීඩියෝ උඩුගත කිරීම්</span>
+<span class="text-primary font-bold">80%</span>
+</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-[80%] rounded-full"></div>
+</div>
+</div>
+<div>
+<div class="flex justify-between text-xs mb-2">
+<span class="text-on-surface-variant font-medium">ලිපි පලකිරීම්</span>
+<span class="text-secondary-fixed-dim font-bold">45%</span>
+</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden">
+<div class="bg-secondary-fixed h-full w-[45%] rounded-full"></div>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Wisdom Quote Container -->
+<div class="md:col-span-12 mt-4">
+<div class="bg-surface-container-low border-l-4 border-secondary-fixed p-8 rounded-xl shadow-sm">
+<span class="material-symbols-outlined text-secondary-fixed-dim text-4xl mb-4 block">format_quote</span>
+<p class="font-headline-md text-headline-md text-on-tertiary-fixed-variant italic serif-font">"සබ්බ දානං ධම්ම දානං ජිනාති" - සියලු දානයන් පරදා ධර්ම දානය ජය ගනී.</p>
+<p class="mt-4 font-label-sm text-label-sm text-on-surface-variant">— ධම්මපදය</p>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 mt-auto bg-stone-100 dark:bg-stone-900 border-t border-stone-200 dark:border-stone-800 font-serif text-sm tracking-wide">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6 px-8 max-w-7xl mx-auto">
+<div class="font-bold text-orange-800 dark:text-orange-500">ධම්ම පාසල් මාධ්‍ය ඒකකය</div>
+<div class="flex gap-8">
+<a class="text-stone-500 dark:text-stone-400 hover:text-orange-600 underline underline-offset-4 opacity-90 hover:opacity-100 transition-opacity" href="#">රහස්‍යතා ප්‍රතිපත්තිය</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-orange-600 underline underline-offset-4 opacity-90 hover:opacity-100 transition-opacity" href="#">භාවිත නියමයන්</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-orange-600 underline underline-offset-4 opacity-90 hover:opacity-100 transition-opacity" href="#">සිතියම</a>
+</div>
+<div class="text-stone-500 dark:text-stone-400 opacity-90"
+<!DOCTYPE html>
+
+<html class="light" lang="si"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:wght@400;600;700&amp;family=Lexend:wght@400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body {
+            background-color: #faf9f5;
+            background-image: radial-gradient(circle at 2px 2px, rgba(143, 78, 0, 0.05) 1px, transparent 0);
+            background-size: 48px 48px;
+        }
+    </style>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary": "#ffffff",
+                        "primary": "#8f4e00",
+                        "outline-variant": "#dbc2b0",
+                        "surface-container-high": "#e9e8e4",
+                        "primary-container": "#ff9933",
+                        "on-secondary-fixed-variant": "#574500",
+                        "secondary-fixed-dim": "#e9c349",
+                        "on-tertiary-fixed": "#2c160e",
+                        "background": "#faf9f5",
+                        "surface-container-low": "#f4f4f0",
+                        "on-primary-container": "#693800",
+                        "primary-fixed-dim": "#ffb77a",
+                        "on-error-container": "#93000a",
+                        "on-error": "#ffffff",
+                        "inverse-primary": "#ffb77a",
+                        "tertiary-fixed": "#ffdbd0",
+                        "primary-fixed": "#ffdcc2",
+                        "secondary-fixed": "#ffe088",
+                        "tertiary-container": "#d0a99d",
+                        "surface-dim": "#dbdad6",
+                        "surface-container": "#efeeea",
+                        "surface-container-highest": "#e3e2df",
+                        "on-tertiary-fixed-variant": "#5d4037",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#8f4e00",
+                        "secondary-container": "#fed65b",
+                        "inverse-surface": "#2f312e",
+                        "inverse-on-surface": "#f2f1ed",
+                        "on-secondary-container": "#745c00",
+                        "secondary": "#735c00",
+                        "outline": "#887364",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed": "#2e1500",
+                        "on-tertiary-container": "#5a3d34",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#e3e2df",
+                        "on-primary-fixed-variant": "#6d3a00",
+                        "on-secondary-fixed": "#241a00",
+                        "on-background": "#1b1c1a",
+                        "on-tertiary": "#ffffff",
+                        "surface": "#faf9f5",
+                        "surface-bright": "#faf9f5",
+                        "on-surface": "#1b1c1a",
+                        "tertiary-fixed-dim": "#e7bdb1",
+                        "on-secondary": "#ffffff",
+                        "tertiary": "#77574d",
+                        "on-surface-variant": "#554336"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "16px",
+                        "lg": "24px",
+                        "gutter": "24px",
+                        "sm": "8px",
+                        "container-max": "1280px",
+                        "xs": "4px",
+                        "unit": "4px",
+                        "xl": "48px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Noto Serif"],
+                        "label-sm": ["Lexend"],
+                        "label-md": ["Lexend"],
+                        "display-lg": ["Noto Serif"],
+                        "headline-lg": ["Noto Serif"],
+                        "body-md": ["Lexend"],
+                        "body-lg": ["Lexend"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "600"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+</head>
+<body class="font-body-md text-on-background">
+<!-- Top Navigation Bar -->
+<header class="bg-orange-50/90 dark:bg-stone-950/90 backdrop-blur-md fixed top-0 w-full z-50 border-b border-stone-200/50 dark:border-stone-800 shadow-sm font-serif antialiased">
+<nav class="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-bold text-orange-700 dark:text-orange-400 tracking-tight">ධම්ම පාසල් ද්වාරය</div>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-orange-500 dark:hover:text-orange-300 transition-colors duration-300" href="#">මුල් පිටුව</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-orange-500 dark:hover:text-orange-300 transition-colors duration-300" href="#">වීඩියෝ සංරක්ෂිතය</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-orange-500 dark:hover:text-orange-300 transition-colors duration-300" href="#">ශිෂ්‍ය බ්ලොග් අඩවිය</a>
+<a class="text-stone-600 dark:text-stone-400 font-medium hover:text-orange-500 dark:hover:text-orange-300 transition-colors duration-300" href="#">පාලක පුවරුව</a>
+<a class="text-orange-700 dark:text-orange-400 border-b-2 border-orange-600 pb-1 font-bold" href="#">සම්බන්ධ වන්න</a>
+</div>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-orange-600 hover:text-orange-500 active:scale-95 duration-150" data-icon="notifications">notifications</button>
+<button class="material-symbols-outlined text-orange-600 hover:text-orange-500 active:scale-95 duration-150" data-icon="account_circle">account_circle</button>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-md hover:bg-on-primary-container transition-colors duration-300 shadow-md">පිවිසෙන්න</button>
+</div>
+</nav>
+</header>
+<main class="pt-24 pb-xl">
+<!-- Hero Section -->
+<section class="max-w-7xl mx-auto px-6 py-12 text-center">
+<h1 class="font-display-lg text-display-lg text-primary mb-4">අප හා සම්බන්ධ වන්න</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">
+                ධර්ම අධ්‍යාපනය සහ අපගේ වැඩසටහන් පිළිබඳ ඕනෑම විමසීමක් සඳහා අප හා සම්බන්ධ වීමට නිදහස් වන්න. ඔබගේ ගමනට සහය වීමට අපි සූදානම්.
+            </p>
+</section>
+<!-- Bento Grid Layout for Contact Info and Form -->
+<section class="max-w-7xl mx-auto px-6 grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<!-- Contact Details Card -->
+<div class="md:col-span-5 flex flex-col gap-gutter">
+<div class="bg-surface-container-lowest border border-outline/10 p-lg rounded-xl shadow-[0_8px_30px_rgb(93,64,55,0.06)]">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="school">school</span>
+                        පාසල් තොරතුරු
+                    </h2>
+<div class="space-y-6">
+<div class="flex items-start gap-4">
+<div class="bg-secondary-container/20 p-3 rounded-lg">
+<span class="material-symbols-outlined text-primary" data-icon="location_on">location_on</span>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-primary">ලිපිනය</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">ශ්‍රී ධර්මරාජ මාවත, මහනුවර,<br/>ශ්‍රී ලංකාව.</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="bg-secondary-container/20 p-3 rounded-lg">
+<span class="material-symbols-outlined text-primary" data-icon="call">call</span>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-primary">දුරකථන</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">+94 81 223 4567<br/>+94 81 223 4568</p>
+</div>
+</div>
+<div class="flex items-start gap-4">
+<div class="bg-secondary-container/20 p-3 rounded-lg">
+<span class="material-symbols-outlined text-primary" data-icon="mail">mail</span>
+</div>
+<div>
+<h3 class="font-label-md text-label-md text-primary">විද්‍යුත් තැපෑල</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">info@dhamma-path.lk</p>
+</div>
+</div>
+</div>
+</div>
+<!-- Wisdom Quote Component -->
+<div class="bg-surface-container-low border-l-4 border-secondary-fixed-dim p-lg rounded-r-xl italic">
+<span class="material-symbols-outlined text-secondary-fixed-dim mb-2 block" data-icon="format_quote">format_quote</span>
+<p class="font-headline-md text-on-tertiary-fixed-variant leading-relaxed">
+                        "ධර්මයෙහි හැසිරෙන්නා ධර්මය විසින්ම රකිනු ලබයි."
+                    </p>
+<cite class="block mt-4 font-label-md text-primary not-italic">— ධම්මපදය</cite>
+</div>
+</div>
+<!-- Contact Form Card -->
+<div class="md:col-span-7 bg-surface-container-lowest border border-outline/10 p-lg rounded-xl shadow-[0_8px_30px_rgb(93,64,55,0.06)]">
+<h2 class="font-headline-md text-headline-md text-on-surface mb-8">අපට පණිවිඩයක් එවන්න</h2>
+<form class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-on-surface-variant">සම්පූර්ණ නම</label>
+<input class="w-full bg-surface p-3 border border-outline/20 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all" placeholder="ඔබේ නම ඇතුළත් කරන්න" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-on-surface-variant">විද්‍යුත් තැපෑල</label>
+<input class="w-full bg-surface p-3 border border-outline/20 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all" placeholder="example@mail.com" type="email"/>
+</div>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-on-surface-variant">විෂය</label>
+<input class="w-full bg-surface p-3 border border-outline/20 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all" placeholder="විමසීමේ ස්වභාවය" type="text"/>
+</div>
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-on-surface-variant">පණිවිඩය</label>
+<textarea class="w-full bg-surface p-3 border border-outline/20 rounded-lg focus:outline-none focus:ring-2 focus:ring-primary/20 focus:border-primary transition-all" placeholder="ඔබේ පණිවිඩය මෙහි සටහන් කරන්න..." rows="5"></textarea>
+</div>
+<button class="w-full bg-primary text-on-primary py-4 rounded-xl font-headline-md shadow-lg shadow-primary/20 hover:bg-on-primary-fixed-variant active:scale-[0.98] transition-all flex items-center justify-center gap-2" type="submit">
+                        පණිවිඩය යොමු කරන්න
+                        <span class="material-symbols-outlined" data-icon="send">send</span>
+</button>
+</form>
+</div>
+</section>
+<!-- Map Section -->
+<section class="max-w-7xl mx-auto px-6 mt-xl">
+<div class="relative w-full h-[500px] rounded-xl overflow-hidden shadow-xl border border-outline/10">
+<div class="absolute inset-0 bg-stone-200" data-alt="Stylized map showing Kandy city center with markers for educational institutions in a soft cream and gold artistic filter" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuDXqA1NNqhbE2W7Yyly5JlKp-d5hk1JlrnBjCTKnLRe1AyUhB9woGBqL-gFej9YRUUqyo560KrTvCTvN4VrD58wtf47uBNGOm3RVgbYy9CXPS2SQRwe9d85F4r6nk4dcdqb4rprEtbqIs4fCoKXGbfoGzDUGojjH6mgnmrkQSVsYbU5kJYRUJC8WEIxPwLjY_FEvC3Fjdlk-A-QhwGT6wbpix5GIV3RwndDbfVW4UlcaoVuEi0JR29BR0cQKobUtgsOcBSCWw0Ig5g'); background-size: cover; background-position: center;">
+<!-- Overlay to make it feel "Interactive" -->
+<div class="absolute inset-0 bg-primary/5"></div>
+<div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 flex flex-col items-center">
+<div class="bg-primary text-on-primary p-3 rounded-full shadow-2xl animate-bounce">
+<span class="material-symbols-outlined" data-icon="location_on" style="font-variation-settings: 'FILL' 1;">location_on</span>
+</div>
+<div class="bg-white/90 backdrop-blur-sm p-4 rounded-xl shadow-lg mt-2 border border-primary/20">
+<p class="font-label-md text-primary">ශ්‍රී ධම්ම පාසල් මධ්‍යස්ථානය</p>
+</div>
+</div>
+</div>
+<div class="absolute bottom-6 left-6 right-6 md:right-auto bg-surface-container-lowest/90 backdrop-blur-md p-6 rounded-xl border border-outline/10 shadow-lg max-w-sm">
+<h3 class="font-headline-md text-primary mb-2">පිවිසෙන ආකාරය</h3>
+<p class="font-body-md text-on-surface-variant">ප්‍රධාන බස් නැවතුම්පොළේ සිට විනාඩි 10ක ඇවිදීමේ දුරකින් අප පිහිටා ඇත.</p>
+<div class="mt-4 flex gap-4">
+<button class="flex-1 border border-primary text-primary py-2 rounded-lg font-label-md hover:bg-primary/5 transition-colors">මාර්ගය පෙන්වන්න</button>
+</div>
+</div>
+</div>
+<div data-location="Kandy, Sri Lanka" style=""></div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 mt-auto bg-stone-100 dark:bg-stone-900 border-t border-stone-200 dark:border-stone-800 font-serif text-sm tracking-wide">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6 px-8 max-w-7xl mx-auto">
+<div class="font-bold text-orange-800 dark:text-orange-500 text-xl">ධම්ම පාසල් ද්වාරය</div>
+<div class="flex gap-8">
+<a class="text-stone-500 dark:text-stone-400 hover:text-orange-600 dark:hover:text-orange-400 underline underline-offset-4 transition-opacity" href="#">රහස්‍යතා ප්‍රතිපත්තිය</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-orange-600 dark:hover:text-orange-400 underline underline-offset-4 transition-opacity" href="#">භාවිත නියමයන්</a>
+<a class="text-stone-500 dark:text-stone-400 hover:text-orange-600 dark:hover:text-orange-400 underline underline-offset-4 transition-opacity" href="#">සිතියම</a>
+</div>
+<div class="text-stone-500 dark:text-stone-400 text-center md:text-right">
+                © 2024 සියලුම හිමිකම් ඇවිරිණි - ධම්ම පාසල් අධ්‍යාපන ඒකකය
+            </div>
+</div>
+</footer>
+</body></html>
+<!DOCTYPE html>
+
+<html class="light" lang="si"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif:ital,wght@0,400;0,600;0,700;1,400&amp;family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "on-primary": "#ffffff",
+                        "primary": "#8f4e00",
+                        "outline-variant": "#dbc2b0",
+                        "surface-container-high": "#e9e8e4",
+                        "primary-container": "#ff9933",
+                        "on-secondary-fixed-variant": "#574500",
+                        "secondary-fixed-dim": "#e9c349",
+                        "on-tertiary-fixed": "#2c160e",
+                        "background": "#faf9f5",
+                        "surface-container-low": "#f4f4f0",
+                        "on-primary-container": "#693800",
+                        "primary-fixed-dim": "#ffb77a",
+                        "on-error-container": "#93000a",
+                        "on-error": "#ffffff",
+                        "inverse-primary": "#ffb77a",
+                        "tertiary-fixed": "#ffdbd0",
+                        "primary-fixed": "#ffdcc2",
+                        "secondary-fixed": "#ffe088",
+                        "tertiary-container": "#d0a99d",
+                        "surface-dim": "#dbdad6",
+                        "surface-container": "#efeeea",
+                        "surface-container-highest": "#e3e2df",
+                        "on-tertiary-fixed-variant": "#5d4037",
+                        "surface-container-lowest": "#ffffff",
+                        "surface-tint": "#8f4e00",
+                        "secondary-container": "#fed65b",
+                        "inverse-surface": "#2f312e",
+                        "inverse-on-surface": "#f2f1ed",
+                        "on-secondary-container": "#745c00",
+                        "secondary": "#735c00",
+                        "outline": "#887364",
+                        "error": "#ba1a1a",
+                        "on-primary-fixed": "#2e1500",
+                        "on-tertiary-container": "#5a3d34",
+                        "error-container": "#ffdad6",
+                        "surface-variant": "#e3e2df",
+                        "on-primary-fixed-variant": "#6d3a00",
+                        "on-secondary-fixed": "#241a00",
+                        "on-background": "#1b1c1a",
+                        "on-tertiary": "#ffffff",
+                        "surface": "#faf9f5",
+                        "surface-bright": "#faf9f5",
+                        "on-surface": "#1b1c1a",
+                        "tertiary-fixed-dim": "#e7bdb1",
+                        "on-secondary": "#ffffff",
+                        "tertiary": "#77574d",
+                        "on-surface-variant": "#554336"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {
+                        "md": "16px",
+                        "lg": "24px",
+                        "gutter": "24px",
+                        "sm": "8px",
+                        "container-max": "1280px",
+                        "xs": "4px",
+                        "unit": "4px",
+                        "xl": "48px"
+                    },
+                    "fontFamily": {
+                        "headline-md": ["Noto Serif"],
+                        "label-sm": ["Lexend"],
+                        "label-md": ["Lexend"],
+                        "display-lg": ["Noto Serif"],
+                        "headline-lg": ["Noto Serif"],
+                        "body-md": ["Lexend"],
+                        "body-lg": ["Lexend"]
+                    },
+                    "fontSize": {
+                        "headline-md": ["24px", {"lineHeight": "32px", "fontWeight": "600"}],
+                        "label-sm": ["12px", {"lineHeight": "16px", "fontWeight": "600"}],
+                        "label-md": ["14px", {"lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "500"}],
+                        "display-lg": ["48px", {"lineHeight": "56px", "letterSpacing": "-0.02em", "fontWeight": "700"}],
+                        "headline-lg": ["32px", {"lineHeight": "40px", "fontWeight": "600"}],
+                        "body-md": ["16px", {"lineHeight": "24px", "fontWeight": "400"}],
+                        "body-lg": ["18px", {"lineHeight": "28px", "fontWeight": "400"}]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .wisdom-gradient {
+            background: linear-gradient(135deg, rgba(255, 153, 51, 0.05) 0%, rgba(143, 78, 0, 0.05) 100%);
+        }
+        .step-active {
+            box-shadow: 0 0 0 4px rgba(255, 153, 51, 0.2);
+        }
+    </style>
+</head>
+<body class="bg-background font-body-md text-on-surface selection:bg-primary-container selection:text-on-primary-container">
+<!-- TopNavBar -->
+<header class="fixed top-0 w-full z-50 border-b border-stone-200/50 bg-orange-50/90 backdrop-blur-md shadow-sm font-serif antialiased">
+<div class="flex justify-between items-center px-6 py-4 max-w-7xl mx-auto">
+<div class="text-2xl font-bold text-orange-700 tracking-tight">ධම්ම පාසල් ද්වාරය</div>
+<nav class="hidden md:flex gap-8">
+<a class="text-stone-600 font-medium hover:text-orange-500 transition-colors duration-300" href="#">මුල් පිටුව</a>
+<a class="text-orange-700 border-b-2 border-orange-600 pb-1 font-bold" href="#">වීඩියෝ සංරක්ෂිතය</a>
+<a class="text-stone-600 font-medium hover:text-orange-500 transition-colors duration-300" href="#">ශිෂ්‍ය බ්ලොග් අඩවිය</a>
+<a class="text-stone-600 font-medium hover:text-orange-500 transition-colors duration-300" href="#">පාලක පුවරුව</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="material-symbols-outlined text-stone-600 hover:text-primary transition-colors">notifications</button>
+<button class="material-symbols-outlined text-stone-600 hover:text-primary transition-colors">account_circle</button>
+<button class="bg-primary text-on-primary px-6 py-2 rounded-full font-label-md hover:opacity-90 active:scale-95 transition-all">පිවිසෙන්න</button>
+</div>
+</div>
+</header>
+<main class="pt-32 pb-xl px-gutter max-w-5xl mx-auto">
+<!-- Page Header -->
+<div class="mb-xl text-center">
+<h1 class="font-display-lg text-display-lg text-primary mb-4">නව වීඩියෝවක් එක් කරන්න</h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-2xl mx-auto">දැනුම බෙදාගැනීම උතුම්ම දානයයි. ඔබේ අධ්‍යාපනික වීඩියෝව පහත පියවර අනුගමනය කරමින් පහසුවෙන් උඩුගත කරන්න.</p>
+</div>
+<!-- Step Indicator -->
+<div class="flex justify-between items-center mb-xl relative max-w-3xl mx-auto">
+<div class="absolute top-1/2 left-0 w-full h-0.5 bg-surface-container-high -translate-y-1/2 z-0"></div>
+<div class="relative z-10 flex flex-col items-center gap-2">
+<div class="w-12 h-12 rounded-full bg-primary text-on-primary flex items-center justify-center font-bold step-active">1</div>
+<span class="font-label-md text-primary">ගොනුව තෝරන්න</span>
+</div>
+<div class="relative z-10 flex flex-col items-center gap-2">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center font-bold">2</div>
+<span class="font-label-md text-on-surface-variant">විස්තර ඇතුළත් කරන්න</span>
+</div>
+<div class="relative z-10 flex flex-col items-center gap-2">
+<div class="w-12 h-12 rounded-full bg-surface-container-highest text-on-surface-variant flex items-center justify-center font-bold">3</div>
+<span class="font-label-md text-on-surface-variant">සමාලෝචනය</span>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter">
+<!-- Main Form Area -->
+<div class="lg:col-span-8">
+<div class="bg-surface-container-lowest rounded-xl p-lg border border-outline-variant/30 shadow-md">
+<!-- Section 1: Upload -->
+<div class="mb-xl">
+<label class="block font-headline-md text-headline-md text-on-tertiary-fixed-variant mb-md">වීඩියෝ ගොනුව</label>
+<div class="border-2 border-dashed border-primary-container/50 rounded-xl p-xl flex flex-col items-center justify-center bg-orange-50/30 hover:bg-orange-50/50 transition-all cursor-pointer">
+<span class="material-symbols-outlined text-6xl text-primary mb-md" data-icon="cloud_upload">cloud_upload</span>
+<p class="font-body-lg text-body-lg text-primary font-semibold mb-2">ගොනුව මෙතැනට ඇද දමන්න</p>
+<p class="font-body-md text-body-md text-on-surface-variant mb-lg">හෝ පරිගණකයෙන් තෝරන්න (MP4, MOV)</p>
+<button class="bg-primary text-on-primary px-8 py-3 rounded-xl font-label-md shadow-lg shadow-primary/20">ගොනුව තෝරන්න</button>
+</div>
+</div>
+<!-- Section 2: Metadata -->
+<div class="space-y-lg">
+<h2 class="font-headline-md text-headline-md text-on-tertiary-fixed-variant border-l-4 border-primary pl-4">මූලික තොරතුරු</h2>
+<div class="space-y-sm">
+<label class="block font-label-md text-on-surface-variant">වීඩියෝ මාතෘකාව</label>
+<input class="w-full bg-surface-container-low border-outline-variant rounded-lg p-md focus:ring-2 focus:ring-primary focus:border-primary transition-all" placeholder="උදා: මංගල සූත්‍රය පිළිබඳ පැහැදිලි කිරීම" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-md">
+<div class="space-y-sm">
+<label class="block font-label-md text-on-surface-variant">ප්‍රවර්ගය</label>
+<select class="w-full bg-surface-container-low border-outline-variant rounded-lg p-md focus:ring-2 focus:ring-primary">
+<option>ධර්ම කරුණු</option>
+<option>පාලි භාෂාව</option>
+<option>බුද්ධ චරිතය</option>
+<option>සදාචාර අධ්‍යාපනය</option>
+</select>
+</div>
+<div class="space-y-sm">
+<label class="block font-label-md text-on-surface-variant">අදාළ ශ්‍රේණිය</label>
+<select class="w-full bg-surface-container-low border-outline-variant rounded-lg p-md focus:ring-2 focus:ring-primary">
+<option>සියලුම ශ්‍රේණි</option>
+<option>1 - 5 ශ්‍රේණි</option>
+<option>6 - 9 ශ්‍රේණි</option>
+<option>10 - 13 ශ්‍රේණි</option>
+</select>
+</div>
+</div>
+<div class="space-y-sm">
+<label class="block font-label-md text-on-surface-variant">විස්තරය</label>
+<textarea class="w-full bg-surface-container-low border-outline-variant rounded-lg p-md focus:ring-2 focus:ring-primary transition-all" placeholder="වීඩියෝවේ අන්තර්ගතය පිළිබඳ කෙටි හැඳින්වීමක්..." rows="4"></textarea>
+</div>
+<div class="space-y-sm">
+<label class="block font-label-md text-on-surface-variant">ප්‍රධාන පින්තූරය (Thumbnail)</label>
+<div class="flex items-center gap-md">
+<div class="w-40 h-24 bg-surface-container-high rounded-lg flex items-center justify-center border border-outline-variant">
+<span class="material-symbols-outlined text-on-surface-variant" data-icon="image">image</span>
+</div>
+<button class="bg-secondary-container text-on-secondary-container px-4 py-2 rounded-lg font-label-sm border border-secondary hover:bg-secondary-fixed transition-colors">රූපයක් එක් කරන්න</button>
+</div>
+</div>
+</div>
+<!-- Navigation Buttons -->
+<div class="mt-xl flex justify-between border-t border-outline-variant/30 pt-lg">
+<button class="text-on-surface-variant font-label-md px-6 py-2 hover:bg-surface-container-high rounded-lg transition-all">පෙර පියවර</button>
+<button class="bg-primary text-on-primary font-label-md px-12 py-3 rounded-xl shadow-lg shadow-primary/20 hover:scale-[1.02] active:scale-95 transition-all">මීළඟ පියවර</button>
+</div>
+</div>
+</div>
+<!-- Sidebar Guidance -->
+<div class="lg:col-span-4 space-y-lg">
+<!-- Wisdom Quote Container -->
+<div class="bg-surface-container-lowest rounded-xl p-lg border-l-4 border-secondary-fixed shadow-sm wisdom-gradient">
+<span class="material-symbols-outlined text-primary mb-2" data-icon="format_quote">format_quote</span>
+<p class="font-headline-md text-headline-md italic text-on-tertiary-fixed-variant leading-relaxed">
+                        "ධර්ම දානය සියලු දානයන්ට වඩා උතුම් වේ."
+                    </p>
+<p class="font-label-sm text-primary mt-4">— ධම්මපදය</p>
+</div>
+<!-- Guidelines Card -->
+<div class="bg-surface-container-lowest rounded-xl p-lg border border-outline-variant/30 shadow-sm">
+<h3 class="font-headline-md text-headline-md text-on-surface mb-md flex items-center gap-2">
+<span class="material-symbols-outlined text-primary" data-icon="lightbulb">lightbulb</span>
+                        උපදෙස්
+                    </h3>
+<ul class="space-y-4">
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-secondary text-sm mt-1" data-icon="check_circle">check_circle</span>
+<p class="font-body-md text-on-surface-variant">වීඩියෝවේ පැහැදිලි බව (HD) පිළිබඳව සැලකිලිමත් වන්න.</p>
+</li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-secondary text-sm mt-1" data-icon="check_circle">check_circle</span>
+<p class="font-body-md text-on-surface-variant">ශ්‍රව්‍ය පථය (Audio) ඉතා පැහැදිලි විය යුතුය.</p>
+</li>
+<li class="flex gap-3">
+<span class="material-symbols-outlined text-secondary text-sm mt-1" data-icon="check_circle">check_circle</span>
+<p class="font-body-md text-on-surface-variant">වීඩියෝව සඳහා සුදුසු මාතෘකාවක් සහ විස්තරයක් එක් කරන්න.</p>
+</li>
+</ul>
+</div>
+<!-- Preview Card -->
+<div class="bg-surface-container rounded-xl overflow-hidden shadow-sm relative group">
+<img class="w-full h-48 object-cover opacity-80 group-hover:scale-105 transition-transform duration-700" data-alt="Ancient Buddhist temple ruins in Sri Lanka with intricate stone carvings under a serene sunset sky" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCi3Chjy1Pg4ot1CHzmJpFERwzxtMXSJgJkQUc66KPi0iMjMidi0QR6dpt_h8G802m-8_h640UDkTVMAOTMS9zDT5TdKxEOsf3rXRVmJpsrMUXLzxBFLdyFK4htJXSXL0jJOSlWtS6nZ7zoJPx-4Y8H9PIcyAX53Ig4Fs41BemvObUY25TJVkjUTcqxTwEUZ8DuNAwWivckK_hwGTOtAICg76iMMLMQmdAQi6p-XjCSJ27mcg-MkBmEPxw2o0jtZmjeOtMjVBDbrlY"/>
+<div class="absolute inset-0 bg-gradient-to-t from-black/80 via-black/20 to-transparent flex flex-col justify-end p-md">
+<p class="text-white font-label-sm uppercase tracking-widest opacity-80 mb-1">Preview</p>
+<h4 class="text-white font-headline-md text-headline-md line-clamp-1">මීළඟට විකාශනය වන වීඩියෝව...</h4>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- Footer -->
+<footer class="w-full py-12 mt-auto border-t border-stone-200 bg-stone-100 font-serif text-sm tracking-wide">
+<div class="flex flex-col md:flex-row justify-between items-center gap-6 px-8 max-w-7xl mx-auto">
+<div class="font-bold text-orange-800 text-lg">ධම්ම පාසල් අධ්‍යාපන ඒකකය</div>
+<div class="flex gap-8">
+<a class="text-stone-500 hover:text-orange-600 underline underline-offset-4 transition-opacity" href="#">රහස්‍යතා ප්‍රතිපත්තිය</a>
+<a class="text-stone-500 hover:text-orange-600 underline underline-offset-4 transition-opacity" href="#">භාවිත නියමයන්</a>
+<a class="text-stone-500 hover:text-orange-600 underline underline-offset-4 transition-opacity" href="#">සිතියම</a>
+</div>
+<div class="text-stone-500">© 2024 සියලුම හිමිකම් ඇවිරිණි - ධම්ම පාසල් අධ්‍යාපන ඒකකය</div>
+</div>
+</footer>
+</body></html>
+
+  
+
